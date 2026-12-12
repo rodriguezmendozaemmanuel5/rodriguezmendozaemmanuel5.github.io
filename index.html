@@ -133,8 +133,8 @@
 
         <!-- Centered Grayscale Portrait (with clean fallback monogram if profile.png not uploaded yet) -->
         <div class="pointer-events-none absolute inset-0 z-10 flex items-end justify-center">
-            <img src="assets/profile.png" alt="Emmanuel Rodríguez Mendoza portrait"
-                 class="h-[76vh] md:h-[86vh] w-auto max-w-none object-cover object-top grayscale contrast-110 select-none"
+            <img src="assets/profile.jpg" alt="Emmanuel Rodríguez Mendoza portrait"
+                 class="h-[76vh] md:h-[86vh] w-auto max-w-none object-cover object-top grayscale contrast-110 mix-blend-multiply select-none"
                  onerror="this.style.display='none'; document.getElementById('hero-monogram-fallback').classList.remove('hidden'); document.getElementById('hero-monogram-fallback').classList.add('flex');">
             <div id="hero-monogram-fallback"
                  class="hidden mb-36 md:mb-44 w-56 h-56 md:w-72 md:h-72 rounded-full border-2 border-[#C6C6C6]/60 bg-[#888C8D]/60 backdrop-blur-sm items-center justify-center flex-col select-none">
@@ -496,7 +496,7 @@
         <!-- 4. Profile Avatar (Opens About & Impact Modal) -->
         <button type="button" data-open-about aria-label="About & Quantified Impact" title="About & Quantified Impact"
                 class="w-10 h-10 sm:w-[50px] sm:h-[50px] rounded-full overflow-hidden border border-[#262626] bg-[#262626] hover:border-[#D4D4D4] transition flex items-center justify-center">
-            <img src="assets/profile.png" alt="Emmanuel"
+            <img src="assets/profile.jpg" alt="Emmanuel"
                  class="w-full h-full object-cover object-top grayscale contrast-110"
                  onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
             <span class="hidden w-full h-full items-center justify-center font-display font-medium text-xs text-white">ER</span>

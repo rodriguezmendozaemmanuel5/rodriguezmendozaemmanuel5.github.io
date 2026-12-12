@@ -297,7 +297,7 @@
                     <div class="flex items-start justify-between gap-4 border-b border-[#262626] pb-6">
                         <div class="flex items-center gap-4">
                             <div class="w-16 h-16 rounded-full overflow-hidden bg-[#1E1E1E] border border-[#262626] shrink-0 flex items-center justify-center">
-                                <img src="assets/profile.png" alt="Emmanuel Rodríguez Mendoza"
+                                <img src="assets/profile.jpg" alt="Emmanuel Rodríguez Mendoza"
                                      class="w-full h-full object-cover object-top grayscale contrast-110"
                                      onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                                 <span class="hidden w-full h-full items-center justify-center font-['DM_Sans'] font-medium text-lg text-white">ER</span>
