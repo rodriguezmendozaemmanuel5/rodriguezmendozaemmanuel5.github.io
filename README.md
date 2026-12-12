@@ -37,6 +37,12 @@ Core competencies and hands-on focus:
 * **Technologies:** Python 3.x, Pandas, OpenPyXL, python-docx, Email/SMTP Automation, Data Quality.
 * **Repository:** [IPS_Smart_Audit_-_Compliance_Bot](https://github.com/rodriguezmendozaemmanuel5/IPS_Smart_Audit_-_Compliance_Bot)
 
+### 3. SuperHUB Enterprise — Power Utility Invoice Extractor
+* **Focus:** Full-Stack RPA, Computer Vision (OCR) & PostgreSQL `JSONB` Persistence (SENA ADSO Ficha 3388942 — co-authored with Jeison Jair Campos Galindo & Rodrigo Jiménez Avella).
+* **Status:** Validated end-to-end in controlled environment (12 invoices, 12 utilities, 91.7% OCR accuracy); client pilot scheduled for **2027**.
+* **Technologies:** FastAPI, PostgreSQL 15+ (`JSONB`), Selenium / `undetected-chromedriver`, OpenCV, Tesseract OCR, SHA-256 Deduplication, JWT/TLS, `pg_dump` & Log Retention.
+* **Repository:** [superhub-enterprise](https://github.com/rodriguezmendozaemmanuel5/superhub-enterprise)
+
 ---
 
 ## 🛠️ Technologies & Tools

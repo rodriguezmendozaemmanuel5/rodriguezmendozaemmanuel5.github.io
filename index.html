@@ -141,6 +141,7 @@
                 <a href="#impacto" class="hover:text-cyan-400 transition">Impact</a>
                 <a href="#proyecto-bi" class="hover:text-cyan-400 transition">People Analytics</a>
                 <a href="#proyecto-software" class="hover:text-cyan-400 transition">Python Automation</a>
+                <a href="#proyecto-superhub" class="hover:text-cyan-400 transition">SuperHUB RPA</a>
                 <a href="#habilidades" class="hover:text-cyan-400 transition">Tech Stack</a>
                 <a href="#contacto" class="hover:text-cyan-400 transition">Contact</a>
             </div>
@@ -561,6 +562,165 @@
 
 
         <!-- ========================================================================= -->
+        <!-- SECTION: SUPERHUB ENTERPRISE (RPA & OCR PLATFORM)                         -->
+        <!-- ========================================================================= -->
+        <section id="proyecto-superhub" class="space-y-8">
+            <!-- Section Header -->
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-slate-800/80 pb-6">
+                <div>
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-emerald-950/80 text-emerald-400 border border-emerald-800 text-xs font-mono mb-2">
+                        <i class="fas fa-bolt"></i> Full-Stack RPA, OCR &amp; PostgreSQL JSONB (SENA ADSO 3388942)
+                    </div>
+                    <h2 class="text-3xl font-extrabold text-white tracking-tight">
+                        SuperHUB Enterprise — Power Utility Invoice Extractor
+                    </h2>
+                    <p class="text-slate-400 text-sm mt-1">
+                        Automated invoice extraction across 12 Colombian power utilities, OpenCV + Tesseract OCR pipeline, PostgreSQL 15+ JSONB persistence, SHA-256 deduplication, and 5-view SPA with Light/Dark/System themes.
+                    </p>
+                </div>
+                <div class="flex items-center gap-3">
+                    <a href="https://github.com/rodriguezmendozaemmanuel5/superhub-enterprise" target="_blank"
+                        class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 hover:bg-emerald-500/20 text-xs font-semibold transition">
+                        <i class="fab fa-github"></i> View Code &amp; Docs <i class="fas fa-external-link-alt text-[10px]"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Main Project Card -->
+            <div class="glass-card rounded-2xl p-6 md:p-8 space-y-8">
+
+                <!-- Interactive Tabbed Gallery -->
+                <div class="space-y-4">
+                    <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-3">
+                        <div class="flex flex-wrap gap-2" id="tabs-sh">
+                            <button onclick="switchTabSuperhub('tab-sh-overview', this)"
+                                class="tab-btn active px-3.5 py-2 rounded-lg text-xs font-mono font-semibold border border-slate-800 text-slate-300 hover:text-white transition flex items-center gap-2">
+                                <i class="fas fa-chart-line"></i> 1. Analytics Dashboard &amp; JWT Auth
+                            </button>
+                            <button onclick="switchTabSuperhub('tab-sh-rpa', this)"
+                                class="tab-btn px-3.5 py-2 rounded-lg text-xs font-mono font-semibold border border-slate-800 text-slate-300 hover:text-white transition flex items-center gap-2">
+                                <i class="fas fa-robot"></i> 2. RPA Extraction &amp; OCR Vault
+                            </button>
+                            <button onclick="switchTabSuperhub('tab-sh-system', this)"
+                                class="tab-btn px-3.5 py-2 rounded-lg text-xs font-mono font-semibold border border-slate-800 text-slate-300 hover:text-white transition flex items-center gap-2">
+                                <i class="fas fa-server"></i> 3. System Health &amp; PG Maintenance
+                            </button>
+                        </div>
+                        <span class="text-xs text-slate-400 font-mono hidden lg:inline-flex items-center gap-1">
+                            <i class="fas fa-search-plus text-emerald-400"></i> Click screenshot to inspect in full HD
+                        </span>
+                    </div>
+
+                    <!-- View 1: Dashboard & Login -->
+                    <div id="tab-sh-overview" class="tab-pane-sh block space-y-3">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div class="relative group rounded-xl overflow-hidden border border-slate-800 bg-slate-950 cursor-pointer"
+                                 onclick="openLightbox('assets/superhub_dashboard.png', 'SuperHUB Enterprise — Analytical Dashboard displaying 12 demo invoices across 12 Colombian power utilities with 91.7% OCR success rate.')">
+                                <img src="assets/superhub_dashboard.png" alt="SuperHUB Analytical Dashboard" class="w-full h-56 object-cover object-top group-hover:scale-[1.02] transition">
+                                <div class="p-2.5 bg-slate-900/90 text-[11px] font-mono text-slate-300 border-t border-slate-800 flex items-center justify-between">
+                                    <span>Analytical Dashboard (12 Utilities · 91.7% OCR)</span>
+                                    <i class="fas fa-expand text-emerald-400"></i>
+                                </div>
+                            </div>
+                            <div class="relative group rounded-xl overflow-hidden border border-slate-800 bg-slate-950 cursor-pointer"
+                                 onclick="openLightbox('assets/superhub_login.png', 'SuperHUB Enterprise — JWT (HS256) authenticated portal with environment-enforced secrets, strict CORS, and Light/Dark/System theme support.')">
+                                <img src="assets/superhub_login.png" alt="SuperHUB JWT Login Screen" class="w-full h-56 object-cover object-top group-hover:scale-[1.02] transition">
+                                <div class="p-2.5 bg-slate-900/90 text-[11px] font-mono text-slate-300 border-t border-slate-800 flex items-center justify-between">
+                                    <span>JWT Auth &amp; Security Hardened Entry</span>
+                                    <i class="fas fa-expand text-emerald-400"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-xs text-slate-400 font-mono">
+                            <strong class="text-emerald-400">Executive Telemetry &amp; Access Control:</strong> End-to-end validated in controlled environment (12 invoices, 12 utilities, 91.7% OCR accuracy); client pilot scheduled for 2027.
+                        </p>
+                    </div>
+
+                    <!-- View 2: RPA Extraction & OCR Vault -->
+                    <div id="tab-sh-rpa" class="tab-pane-sh hidden space-y-3">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div class="relative group rounded-xl overflow-hidden border border-slate-800 bg-slate-950 cursor-pointer"
+                                 onclick="openLightbox('assets/superhub_extraccion.png', 'Extraction Center — Real-time HTTP log streaming for 12 headless utility RPA bots with %PDF- signature validation and transactional rollback.')">
+                                <img src="assets/superhub_extraccion.png" alt="SuperHUB Extraction Center" class="w-full h-56 object-cover object-top group-hover:scale-[1.02] transition">
+                                <div class="p-2.5 bg-slate-900/90 text-[11px] font-mono text-slate-300 border-t border-slate-800 flex items-center justify-between">
+                                    <span>Extraction Center &amp; Live Bot Streaming</span>
+                                    <i class="fas fa-expand text-emerald-400"></i>
+                                </div>
+                            </div>
+                            <div class="relative group rounded-xl overflow-hidden border border-slate-800 bg-slate-950 cursor-pointer"
+                                 onclick="openLightbox('assets/superhub_boveda_ocr.png', 'OCR Invoice Vault — Extracted fields stored in PostgreSQL JSONB with SHA-256 deduplication, confidence thresholds, and .xlsx/.csv export.')">
+                                <img src="assets/superhub_boveda_ocr.png" alt="SuperHUB OCR Invoice Vault" class="w-full h-56 object-cover object-top group-hover:scale-[1.02] transition">
+                                <div class="p-2.5 bg-slate-900/90 text-[11px] font-mono text-slate-300 border-t border-slate-800 flex items-center justify-between">
+                                    <span>OCR Invoice Vault &amp; .xlsx/.csv Export</span>
+                                    <i class="fas fa-expand text-emerald-400"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-xs text-slate-400 font-mono">
+                            <strong class="text-emerald-400">RPA &amp; Computer Vision Pipeline:</strong> OpenCV preprocessing + Tesseract OCR extracting structured billing entities into PostgreSQL 15+ <code>JSONB</code> with confidence-based review states.
+                        </p>
+                    </div>
+
+                    <!-- View 3: System Health -->
+                    <div id="tab-sh-system" class="tab-pane-sh hidden">
+                        <div class="relative group rounded-xl overflow-hidden border border-slate-800 bg-slate-950 cursor-pointer"
+                             onclick="openLightbox('assets/superhub_sistema.png', 'System Status &amp; Configuration — Health monitoring, PostgreSQL 15+ backup verification (pg_dump), and automated log retention policies.')">
+                            <img src="assets/superhub_sistema.png" alt="SuperHUB System Health View"
+                                class="w-full h-auto object-cover group-hover:scale-[1.01] transition duration-300">
+                            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition flex items-end p-4">
+                                <span class="text-xs text-emerald-300 font-mono bg-slate-900/90 px-3 py-1.5 rounded-lg border border-emerald-500/30 flex items-center gap-2">
+                                    <i class="fas fa-expand"></i> Expand full screen view
+                                </span>
+                            </div>
+                        </div>
+                        <p class="text-xs text-slate-400 mt-2 font-mono">
+                            <strong class="text-emerald-400">Database Reliability &amp; Retention:</strong> Automated <code>pg_dump</code> backups with restore verification (<code>pg_maintenance.py</code>) and stored-procedure log archiving (<code>sp_archivar_logs_extraccion</code>).
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Architecture & Team Highlights -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 pt-4 border-t border-slate-800/80">
+                    <div class="space-y-2">
+                        <div class="flex items-center gap-2 text-emerald-400 text-sm font-bold">
+                            <i class="fas fa-robot"></i> 12 Utility RPA Bots
+                        </div>
+                        <p class="text-xs text-slate-300 leading-relaxed">
+                            Dedicated headless bots (Afinia, Air-e, Cedenar, Celsia, CENS, CEO, CHEC, EEP, Electrocaquetá, Electrohuila, Enerca, ESSA) with shared transactional persistence.
+                        </p>
+                    </div>
+                    <div class="space-y-2">
+                        <div class="flex items-center gap-2 text-cyan-400 text-sm font-bold">
+                            <i class="fas fa-eye"></i> OpenCV + Tesseract OCR
+                        </div>
+                        <p class="text-xs text-slate-300 leading-relaxed">
+                            Adaptive binarization, deskewing, and entity parsing into PostgreSQL 15+ <code>JSONB</code> with SHA-256 deduplication and <code>.xlsx</code> / <code>.csv</code> export.
+                        </p>
+                    </div>
+                    <div class="space-y-2">
+                        <div class="flex items-center gap-2 text-indigo-400 text-sm font-bold">
+                            <i class="fas fa-users"></i> SENA ADSO Team (Ficha 3388942)
+                        </div>
+                        <p class="text-xs text-slate-300 leading-relaxed">
+                            Co-authored by <strong>Emmanuel Rodríguez Mendoza</strong>, <strong>Jeison Jair Campos Galindo</strong>, and <strong>Rodrigo Jiménez Avella</strong>. Client pilot scheduled for 2027.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Stack Tags -->
+                <div class="flex flex-wrap gap-2 pt-2 border-t border-slate-800/60">
+                    <span class="px-2.5 py-1 bg-slate-950 text-emerald-300 text-xs rounded-md border border-emerald-950/60 font-mono">FastAPI &amp; Uvicorn</span>
+                    <span class="px-2.5 py-1 bg-slate-950 text-cyan-300 text-xs rounded-md border border-cyan-950/60 font-mono">PostgreSQL 15+ (JSONB)</span>
+                    <span class="px-2.5 py-1 bg-slate-950 text-slate-300 text-xs rounded-md border border-slate-800 font-mono">Selenium / RPA</span>
+                    <span class="px-2.5 py-1 bg-slate-950 text-slate-300 text-xs rounded-md border border-slate-800 font-mono">OpenCV &amp; Tesseract OCR</span>
+                    <span class="px-2.5 py-1 bg-slate-950 text-indigo-300 text-xs rounded-md border border-indigo-950/60 font-mono">SHA-256 &amp; JWT</span>
+                    <span class="px-2.5 py-1 bg-slate-950 text-slate-300 text-xs rounded-md border border-slate-800 font-mono">pg_dump &amp; Retention</span>
+                    <span class="px-2.5 py-1 bg-slate-950 text-slate-300 text-xs rounded-md border border-slate-800 font-mono">Docker &amp; RabbitMQ</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================================= -->
         <!-- SECTION: TECHNICAL SKILLS & COMPETENCIES MATRIX -->
         <!-- ========================================================================= -->
         <section id="habilidades" class="space-y-8">
@@ -736,6 +896,15 @@
             document.getElementById(tabId).classList.remove('hidden');
 
             document.querySelectorAll('#tabs-ips .tab-btn-alt').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+        }
+
+        // Tab controls for SuperHUB Enterprise
+        function switchTabSuperhub(tabId, btn) {
+            document.querySelectorAll('.tab-pane-sh').forEach(el => el.classList.add('hidden'));
+            document.getElementById(tabId).classList.remove('hidden');
+
+            document.querySelectorAll('#tabs-sh .tab-btn').forEach(b => b.classList.remove('active'));
             btn.classList.add('active');
         }
 
