@@ -4,25 +4,29 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Emmanuel Rodríguez | People Analytics, SQL, PostgreSQL, BI & Python</title>
+    <title>Emmanuel Rodríguez | People Analytics, SQL, BI & Python Automation</title>
     <meta name="description"
-        content="Professional portfolio of Emmanuel Rodríguez Mendoza. Specialist in People & Data Analytics, advanced SQL & PostgreSQL querying, Power BI, financial DAX modeling, and process automation with Python.">
+        content="People & Data Analytics Specialist and Python Automation Developer, dedicated to turning SQL, Power BI, and RPA pipelines into measurable P&L impact.">
     <meta name="author" content="Emmanuel Rodríguez Mendoza">
 
-    <!-- Open Graph / LinkedIn / WhatsApp -->
+    <!-- Open Graph / LinkedIn -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://rodriguezmendozaemmanuel5.github.io/">
-    <meta property="og:title" content="Emmanuel Rodríguez | People Analytics, SQL & Python Automation">
+    <meta property="og:title" content="Emmanuel Rodríguez | People Analytics & Python Automation">
     <meta property="og:description"
-        content="SQL and PostgreSQL querying, Kimball dimensional modeling, P&L analytics in Power BI (DAX), and process automation with Python.">
+        content="Bridging quantitative data engineering in SQL & PostgreSQL with executive P&L strategy, Power BI simulators, and Python RPA pipelines.">
     <meta property="og:image" content="assets/dashboard_01_hr_overview.png">
 
-    <!-- Fonts: Inter & JetBrains Mono -->
+    <!-- Google Fonts: Inter, DM Sans, IBM Plex Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@300;400;500;600&display=swap"
         rel="stylesheet">
+
+    <!-- Devicon & FontAwesome 6 -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -32,916 +36,489 @@
                 extend: {
                     fontFamily: {
                         sans: ['Inter', 'sans-serif'],
-                        mono: ['JetBrains Mono', 'monospace'],
+                        display: ['"DM Sans"', 'sans-serif'],
+                        mono: ['"IBM Plex Mono"', 'monospace'],
                     },
                     colors: {
-                        slate: {
-                            950: '#070B12',
-                            900: '#0D1524',
-                            850: '#111B2E',
-                            800: '#1B2A44',
-                            700: '#2A3F63',
-                        },
-                        cyan: {
-                            450: '#00E5FF',
-                            500: '#06b6d4',
-                        }
+                        studio: '#999D9E',
+                        electric: '#455CE9',
+                        bento: '#1E1E1E',
+                        well: '#141414',
+                        dock: '#171717',
+                        dockpill: '#262626',
+                        dockactive: '#D4D4D4',
                     }
                 }
             }
         }
     </script>
 
-    <!-- FontAwesome 6 -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-
     <style>
-        /* Custom styles & visual effect utilities */
-        .glass-panel {
-            background: rgba(13, 21, 36, 0.75);
-            backdrop-filter: blur(14px);
-            -webkit-backdrop-filter: blur(14px);
-            border: 1px solid rgba(255, 255, 255, 0.08);
+        :root {
+            --bg-black: #000000;
+            --bg-white: #FFFFFF;
+            --surface-bento-card: #1E1E1E;
+            --surface-icon-well: #141414;
+            --surface-dock: #171717;
+            --surface-dock-pill: #262626;
+            --surface-dock-active: #D4D4D4;
+            --accent-electric-blue: #455CE9;
+            --text-white: #FFFFFF;
+            --text-black: #000000;
+            --text-bento-desc: #AAAAAA;
+            --text-editorial-muted: #616161;
+            --text-label-gray: #7E7E7E;
+            --border-pill-gray: #AEAEAE;
+            --border-hero-ring: #C6C6C6;
+            --icon-dark-stroke: #1D1D1D;
         }
 
-        .glass-card {
-            background: linear-gradient(135deg, rgba(17, 27, 46, 0.85) 0%, rgba(13, 21, 36, 0.95) 100%);
-            border: 1px solid rgba(255, 255, 255, 0.07);
-            transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+        html,
+        body {
+            overflow-x: hidden;
+            background-color: var(--bg-white);
+            color: var(--text-black);
         }
 
-        .glass-card:hover {
-            border-color: rgba(6, 182, 212, 0.4);
-            transform: translateY(-2px);
-            box-shadow: 0 16px 32px -12px rgba(6, 182, 212, 0.12);
+        /* Seamless Infinite Horizontal Marquee */
+        @keyframes heroMarquee {
+            0% {
+                transform: translate3d(0, 0, 0);
+            }
+
+            100% {
+                transform: translate3d(-50%, 0, 0);
+            }
         }
 
-        .gradient-text-cyan {
-            background: linear-gradient(135deg, #38bdf8 0%, #06b6d4 50%, #22d3ee 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
+        .marquee-track {
+            display: flex;
+            width: max-content;
+            animation: heroMarquee 28s linear infinite;
+            will-change: transform;
         }
 
-        .gradient-text-indigo {
-            background: linear-gradient(135deg, #818cf8 0%, #6366f1 50%, #a855f7 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
+        .marquee-track:hover {
+            animation-play-state: paused;
         }
 
-        .tab-btn.active {
-            background-color: rgba(6, 182, 212, 0.15);
-            border-color: rgba(6, 182, 212, 0.5);
-            color: #22d3ee;
+        @media (prefers-reduced-motion: reduce) {
+            .marquee-track {
+                animation: none;
+            }
         }
 
-        .tab-btn-alt.active {
-            background-color: rgba(99, 102, 241, 0.15);
-            border-color: rgba(99, 102, 241, 0.5);
-            color: #a5b4fc;
-        }
-
-        /* Subtle scrollbar */
-        ::-webkit-scrollbar {
-            width: 8px;
-            height: 8px;
-        }
-
-        ::-webkit-scrollbar-track {
-            background: #070B12;
-        }
-
-        ::-webkit-scrollbar-thumb {
-            background: #1B2A44;
-            border-radius: 4px;
-        }
-
-        ::-webkit-scrollbar-thumb:hover {
-            background: #06b6d4;
+        .magnetic-btn {
+            transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.25s ease;
+            will-change: transform;
         }
     </style>
 </head>
 
-<body class="bg-slate-950 text-slate-100 min-h-screen font-sans antialiased selection:bg-cyan-500 selection:text-white">
+<body class="bg-[#FFFFFF] text-[#000000] font-sans antialiased selection:bg-[#455CE9] selection:text-white">
 
-    <!-- FLOATING NAVBAR -->
-    <nav class="fixed top-0 left-0 right-0 z-50 glass-panel border-b border-slate-800/80">
-        <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
-            <a href="#hero" class="flex items-center gap-3 group">
-                <div class="w-9 h-9 rounded-lg bg-cyan-950 border border-cyan-500/30 flex items-center justify-center text-cyan-400 font-mono font-bold text-sm shadow-[0_0_15px_rgba(6,182,212,0.2)] group-hover:border-cyan-400 transition">
-                    ER
-                </div>
-                <div class="flex flex-col">
-                    <span class="text-sm font-bold text-white tracking-tight group-hover:text-cyan-300 transition">Emmanuel Rodríguez</span>
-                    <span class="text-[11px] text-slate-400 font-mono">SQL & BI | Python</span>
-                </div>
+    <!-- ========================================================================= -->
+    <!-- 1. HERO SECTION (STUDIO GRAY #999D9E + PORTRAIT + INFINITE MARQUEE) -->
+    <!-- ========================================================================= -->
+    <header class="relative min-h-[92vh] bg-[#999D9E] overflow-hidden flex flex-col justify-between">
+        <!-- Top Editorial Bar -->
+        <div class="relative z-20 w-full max-w-[1680px] mx-auto px-6 md:px-16 pt-9 flex flex-col md:flex-row md:items-start justify-between gap-6 text-[#FFFFFF]">
+            <a href="index.html" class="font-sans font-medium text-[20px] tracking-tight hover:opacity-80 transition shrink-0">
+                © Code by Emmanuel
             </a>
+            <p class="font-sans font-light text-[17px] md:text-[20px] leading-[1.45] max-w-[560px] md:text-right text-[#FFFFFF]/95">
+                People & Data Analytics Specialist and Python Automation Developer, dedicated to turning SQL, Power BI, and RPA pipelines into measurable P&L impact.
+            </p>
+        </div>
 
-            <!-- Desktop Links -->
-            <div class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-300">
-                <a href="#impacto" class="hover:text-cyan-400 transition">Impact</a>
-                <a href="#proyecto-bi" class="hover:text-cyan-400 transition">People Analytics</a>
-                <a href="#proyecto-software" class="hover:text-cyan-400 transition">Python Automation</a>
-                <a href="#proyecto-superhub" class="hover:text-cyan-400 transition">SuperHUB RPA</a>
-                <a href="#habilidades" class="hover:text-cyan-400 transition">Tech Stack</a>
-                <a href="#contacto" class="hover:text-cyan-400 transition">Contact</a>
-            </div>
-
-            <!-- Navbar Action Buttons -->
-            <div class="flex items-center gap-3">
-                <a href="https://www.linkedin.com/in/emmanuel-rodríguez-mendoza-aa638a220" target="_blank"
-                    class="hidden sm:inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-900 border border-slate-700 hover:border-cyan-500 hover:text-cyan-300 transition">
-                    <i class="fab fa-linkedin text-cyan-400"></i> LinkedIn
-                </a>
-                <a href="#contacto"
-                    class="inline-flex items-center gap-2 px-4 py-1.5 rounded-lg text-xs font-semibold bg-cyan-500 text-slate-950 hover:bg-cyan-400 shadow-[0_0_20px_rgba(6,182,212,0.3)] transition">
-                    <i class="fas fa-paper-plane"></i> Get in Touch
-                </a>
+        <!-- Centered Grayscale Portrait (with clean fallback monogram if profile.png not uploaded yet) -->
+        <div class="pointer-events-none absolute inset-0 z-10 flex items-end justify-center">
+            <img src="assets/profile.png" alt="Emmanuel Rodríguez Mendoza portrait"
+                 class="h-[76vh] md:h-[86vh] w-auto max-w-none object-cover object-top grayscale contrast-110 select-none"
+                 onerror="this.style.display='none'; document.getElementById('hero-monogram-fallback').classList.remove('hidden'); document.getElementById('hero-monogram-fallback').classList.add('flex');">
+            <div id="hero-monogram-fallback"
+                 class="hidden mb-36 md:mb-44 w-56 h-56 md:w-72 md:h-72 rounded-full border-2 border-[#C6C6C6]/60 bg-[#888C8D]/60 backdrop-blur-sm items-center justify-center flex-col select-none">
+                <span class="font-display font-medium text-6xl md:text-8xl tracking-tight text-white/90">ER</span>
+                <span class="font-mono text-[11px] uppercase tracking-[0.25em] text-white/75 mt-2">People & Data</span>
             </div>
         </div>
-    </nav>
 
-    <!-- HERO SECTION -->
-    <header id="hero" class="relative pt-32 pb-16 px-6 overflow-hidden">
-        <!-- Background Glows -->
-        <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[350px] bg-cyan-500/10 blur-[130px] rounded-full pointer-events-none"></div>
-        <div class="absolute top-1/3 left-1/4 w-[400px] h-[300px] bg-indigo-500/10 blur-[140px] rounded-full pointer-events-none"></div>
+        <!-- Floating Circular Diagonal Arrow (120px, 2px solid #C6C6C6) -->
+        <a href="#intro" aria-label="Scroll to introduction"
+           class="magnetic-btn hidden md:flex absolute right-[10%] lg:right-[15%] top-[36%] z-20 w-[120px] h-[120px] rounded-full border-2 border-[#C6C6C6] items-center justify-center text-[#FFFFFF] hover:bg-white/10 transition group">
+            <svg class="w-10 h-10 transition-transform duration-300 group-hover:translate-x-1 group-hover:translate-y-1"
+                 viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="7" y1="7" x2="17" y2="17"></line>
+                <polyline points="17 7 17 17 7 17"></polyline>
+            </svg>
+        </a>
 
-        <div class="max-w-6xl mx-auto relative z-10">
-            <div class="max-w-3xl space-y-6">
-                <!-- Status Badge -->
-                <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-slate-900/90 border border-slate-800 text-xs font-mono">
-                    <span class="relative flex h-2 w-2">
-                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
-                        <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
-                    </span>
-                    <span class="text-slate-300">Available for strategic projects & technical roles</span>
-                </div>
-
-                <!-- Title & Role -->
-                <div class="space-y-3">
-                    <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight text-white leading-tight">
-                        Emmanuel Rodríguez Mendoza
-                    </h1>
-                    <p class="text-xl sm:text-2xl font-semibold text-slate-300">
-                        Specialist in <span class="gradient-text-cyan">People & Data Analytics (SQL / BI)</span> and <span class="gradient-text-indigo">Python Automation</span>
-                    </p>
-                </div>
-
-                <!-- Executive Summary -->
-                <p class="text-slate-400 text-base sm:text-lg leading-relaxed font-normal">
-                    Connecting quantitative data analysis and extraction in <strong class="text-cyan-300 font-semibold">SQL & PostgreSQL</strong> directly with business financial impact (<strong class="text-slate-200 font-semibold">P&L</strong>). Specialized in relational data structuring under <strong class="text-cyan-300 font-semibold">Kimball Dimensional Modeling (SCD Type 2)</strong>, prescriptive analytics in <strong class="text-cyan-300 font-semibold">Power BI (Advanced DAX)</strong>, and backend scripting in <strong class="text-indigo-300 font-semibold">Python</strong> to automate critical operational and audit workflows.
-                </p>
-
-                <!-- Core Stack Badges -->
-                <div class="flex flex-wrap items-center gap-2 pt-1 font-mono text-xs">
-                    <span class="px-3 py-1.5 rounded-lg bg-cyan-950/70 border border-cyan-500/40 text-cyan-300 font-semibold flex items-center gap-1.5 shadow-[0_0_12px_rgba(6,182,212,0.15)]">
-                        <i class="fas fa-database text-cyan-400"></i> SQL / PostgreSQL
-                    </span>
-                    <span class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-slate-200 flex items-center gap-1.5">
-                        <i class="fas fa-chart-column text-yellow-400"></i> Power BI & DAX
-                    </span>
-                    <span class="px-3 py-1.5 rounded-lg bg-indigo-950/70 border border-indigo-500/40 text-indigo-300 font-semibold flex items-center gap-1.5">
-                        <i class="fab fa-python text-indigo-400"></i> Python Automation
-                    </span>
-                    <span class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-slate-300 flex items-center gap-1.5">
-                        <i class="fas fa-layer-group text-slate-400"></i> Kimball Star Schema
-                    </span>
-                </div>
-
-                <!-- CTAs & Social Links -->
-                <div class="flex flex-wrap items-center gap-4 pt-2">
-                    <a href="#proyectos"
-                        class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-cyan-500 to-blue-600 text-slate-950 font-bold text-sm shadow-[0_0_25px_rgba(6,182,212,0.25)] hover:shadow-[0_0_35px_rgba(6,182,212,0.4)] hover:brightness-110 transition">
-                        <i class="fas fa-chart-pie text-slate-950"></i> View Projects & Case Studies
-                    </a>
-                    <a href="https://github.com/rodriguezmendozaemmanuel5" target="_blank"
-                        class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-slate-900 border border-slate-700 hover:border-cyan-500 text-slate-200 text-sm font-semibold transition">
-                        <i class="fab fa-github text-lg text-white"></i> GitHub
-                    </a>
-                    <a href="https://www.linkedin.com/in/emmanuel-rodríguez-mendoza-aa638a220" target="_blank"
-                        class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-slate-900 border border-slate-700 hover:border-cyan-500 text-slate-200 text-sm font-semibold transition">
-                        <i class="fab fa-linkedin text-lg text-cyan-400"></i> LinkedIn
-                    </a>
-                </div>
+        <!-- Oversized Infinite Horizontal Marquee (Lower Third) -->
+        <div class="relative z-20 w-full pb-10 md:pb-12 pt-36 md:pt-48 overflow-hidden select-none">
+            <div class="marquee-track">
+                <span class="font-sans font-medium text-[#FFFFFF] whitespace-nowrap leading-none tracking-[-0.03em] pr-12"
+                      style="font-size: clamp(5rem, 15.5vw, 18rem);">
+                    People Analytics &amp; Python Developer —
+                </span>
+                <span class="font-sans font-medium text-[#FFFFFF] whitespace-nowrap leading-none tracking-[-0.03em] pr-12"
+                      style="font-size: clamp(5rem, 15.5vw, 18rem);" aria-hidden="true">
+                    People Analytics &amp; Python Developer —
+                </span>
             </div>
         </div>
     </header>
 
-    <!-- METRICS & IMPACT BANNER -->
-    <section id="impacto" class="max-w-6xl mx-auto px-6 py-6">
-        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
-            <div class="glass-card rounded-2xl p-5 border-l-4 border-l-cyan-500">
-                <div class="text-xs font-mono text-cyan-400 uppercase tracking-wider mb-1">Analyzed Workforce</div>
-                <div class="text-3xl font-extrabold text-white">4,500+</div>
-                <div class="text-xs text-slate-400 mt-1">Employees modeled at granular analytical level</div>
+    <!-- ========================================================================= -->
+    <!-- 2. EDITORIAL INTRO SECTION (#FFFFFF) -->
+    <!-- ========================================================================= -->
+    <section id="intro" class="bg-[#FFFFFF] px-6 md:px-16 lg:px-32 pt-24 pb-16">
+        <div class="max-w-[1680px] mx-auto flex flex-col lg:flex-row justify-between items-start gap-12">
+            <!-- Left Primary Statement -->
+            <div class="max-w-[960px]">
+                <h1 class="font-display font-medium text-[#000000] leading-[1.22] tracking-[-0.02em]"
+                    style="font-size: clamp(1.75rem, 2.6vw, 2.5rem);">
+                    Bridging quantitative data engineering in SQL &amp; PostgreSQL with executive P&amp;L strategy. I build Kimball dimensional models, prescriptive Power BI simulators, and Python RPA pipelines that eliminate operational friction.
+                </h1>
             </div>
-            <div class="glass-card rounded-2xl p-5 border-l-4 border-l-emerald-500">
-                <div class="text-xs font-mono text-emerald-400 uppercase tracking-wider mb-1">P&L Impact Exposure</div>
-                <div class="text-3xl font-extrabold text-white">$6.44M</div>
-                <div class="text-xs text-slate-400 mt-1">USD in quantified turnover & SLA penalty risk</div>
-            </div>
-            <div class="glass-card rounded-2xl p-5 border-l-4 border-l-purple-500">
-                <div class="text-xs font-mono text-purple-400 uppercase tracking-wider mb-1">DAX Simulation ROI</div>
-                <div class="text-3xl font-extrabold text-white">7,470%</div>
-                <div class="text-xs text-slate-400 mt-1">Dynamic ROI projected with a 0.2-month payback</div>
-            </div>
-            <div class="glass-card rounded-2xl p-5 border-l-4 border-l-indigo-500">
-                <div class="text-xs font-mono text-indigo-400 uppercase tracking-wider mb-1">Python Automation</div>
-                <div class="text-3xl font-extrabold text-white">100%</div>
-                <div class="text-xs text-slate-400 mt-1">Automated Word (.docx) audit generation & alert dispatch</div>
+
+            <!-- Right Secondary Editorial Copy + Modal Trigger -->
+            <div class="max-w-[480px] lg:text-right flex flex-col lg:items-end">
+                <p class="font-display font-light text-[20px] md:text-[22px] leading-[1.5] text-[#616161]">
+                    Combining a Master’s in HR Management, a Psychology background, and Software Development (ADSO) to turn workforce and compliance data into automated systems.
+                </p>
+
+                <button type="button" data-open-about
+                        class="mt-8 inline-flex items-center gap-4 group focus:outline-none">
+                    <span class="font-display font-normal text-[24px] md:text-[28px] text-[#000000] group-hover:opacity-75 transition">
+                        More about me
+                    </span>
+                    <span class="w-12 h-12 rounded-full border-2 border-[#000000] flex items-center justify-center text-[#000000] group-hover:bg-[#000000] group-hover:text-[#FFFFFF] transition">
+                        <svg class="w-5 h-5 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                             viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="7" y1="17" x2="17" y2="7"></line>
+                            <polyline points="7 7 17 7 17 17"></polyline>
+                        </svg>
+                    </span>
+                </button>
             </div>
         </div>
     </section>
 
-    <!-- MAIN CONTAINER -->
-    <main id="proyectos" class="max-w-6xl mx-auto px-6 py-12 space-y-24">
-
-        <!-- ========================================================================= -->
-        <!-- CASE STUDY 1: WORKFORCE DYNAMIC LENS (DATA & BUSINESS INTELLIGENCE) -->
-        <!-- ========================================================================= -->
-        <section id="proyecto-bi" class="space-y-8">
+    <!-- ========================================================================= -->
+    <!-- 3. "IMPRESSIVE WORKS" 2x2 GRID (#FFFFFF) -->
+    <!-- ========================================================================= -->
+    <section id="works" class="bg-[#FFFFFF] px-6 md:px-16 lg:px-32 py-16">
+        <div class="max-w-[1680px] mx-auto">
             <!-- Section Header -->
-            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-slate-800/80 pb-6">
-                <div>
-                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-cyan-950/80 text-cyan-400 border border-cyan-800 text-xs font-mono mb-2">
-                        <i class="fas fa-cube"></i> Enterprise End-to-End Suite | Business Intelligence
-                    </div>
-                    <h2 class="text-3xl font-extrabold text-white tracking-tight">
-                        Workforce Dynamic Lens
-                    </h2>
-                    <p class="text-slate-400 text-sm mt-1">
-                        Prescriptive People & Financial Analytics Suite with Real-Time Scenario Simulation.
-                    </p>
-                </div>
-                <div class="flex items-center gap-3">
-                    <a href="https://github.com/rodriguezmendozaemmanuel5/workforce-dynamic-lens" target="_blank"
-                        class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-cyan-500/10 border border-cyan-500/30 text-cyan-300 hover:bg-cyan-500/20 text-xs font-semibold transition">
-                        <i class="fab fa-github"></i> Repository & Documentation <i class="fas fa-external-link-alt text-[10px]"></i>
-                    </a>
-                </div>
-            </div>
-
-            <!-- Main Project Card -->
-            <div class="glass-card rounded-2xl p-6 md:p-8 space-y-8">
-
-                <!-- Interactive Tabbed Gallery -->
-                <div class="space-y-4">
-                    <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-3">
-                        <div class="flex flex-wrap gap-2" id="tabs-wdl">
-                            <button onclick="switchTabWdl('tab-boardroom', this)"
-                                class="tab-btn active px-3.5 py-2 rounded-lg text-xs font-mono font-semibold border border-slate-800 text-slate-300 hover:text-white transition flex items-center gap-2">
-                                <i class="fas fa-briefcase"></i> 1. Boardroom Overview (P&L)
-                            </button>
-                            <button onclick="switchTabWdl('tab-absenteeism', this)"
-                                class="tab-btn px-3.5 py-2 rounded-lg text-xs font-mono font-semibold border border-slate-800 text-slate-300 hover:text-white transition flex items-center gap-2">
-                                <i class="fas fa-user-clock"></i> 2. HRBP Center & Bradford Factor
-                            </button>
-                            <button onclick="switchTabWdl('tab-whatif', this)"
-                                class="tab-btn px-3.5 py-2 rounded-lg text-xs font-mono font-semibold border border-slate-800 text-slate-300 hover:text-white transition flex items-center gap-2">
-                                <i class="fas fa-sliders"></i> 3. What-If Financial Simulator
-                            </button>
-                        </div>
-                        <span class="text-xs text-slate-400 font-mono hidden lg:inline-flex items-center gap-1">
-                            <i class="fas fa-search-plus text-cyan-400"></i> Click image to inspect in full HD
-                        </span>
-                    </div>
-
-                    <!-- View 1: Boardroom Overview -->
-                    <div id="tab-boardroom" class="tab-pane-wdl block">
-                        <div class="relative group rounded-xl overflow-hidden border border-slate-800 bg-slate-950 cursor-pointer"
-                             onclick="openLightbox('assets/dashboard_01_hr_overview.png', 'Executive Boardroom Overview — Headcount Control (3,300 Active), Voluntary Attrition Rate (12.5%), Total Severance Cost ($22M USD), and B2B SLA Penalties.')">
-                            <img src="assets/dashboard_01_hr_overview.png" alt="Boardroom Overview Dashboard - Power BI"
-                                class="w-full h-auto object-cover group-hover:scale-[1.01] transition duration-300">
-                            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition flex items-end p-4">
-                                <span class="text-xs text-cyan-300 font-mono bg-slate-900/90 px-3 py-1.5 rounded-lg border border-cyan-500/30 flex items-center gap-2">
-                                    <i class="fas fa-expand"></i> Expand full screen view
-                                </span>
-                            </div>
-                        </div>
-                        <p class="text-xs text-slate-400 mt-2 font-mono">
-                            <strong class="text-cyan-400">C-Level Executive View:</strong> Operational friction modeling, department root-cause breakdown, and quantified $22M USD exposure in turnover costs and contractual SLA breach penalties.
-                        </p>
-                    </div>
-
-                    <!-- View 2: HRBP Center & Bradford Factor -->
-                    <div id="tab-absenteeism" class="tab-pane-wdl hidden">
-                        <div class="relative group rounded-xl overflow-hidden border border-slate-800 bg-slate-950 cursor-pointer"
-                             onclick="openLightbox('assets/dashboard_02_absenteeism_diagnostic.png', 'Tactical HRBP Center — Absenteeism Diagnostic (23k days, 15k spells), employee-level Bradford Factor Score, and compensation equity analysis (Compa-Ratio).')">
-                            <img src="assets/dashboard_02_absenteeism_diagnostic.png" alt="Absenteeism Diagnostic Dashboard - Power BI"
-                                class="w-full h-auto object-cover group-hover:scale-[1.01] transition duration-300">
-                            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition flex items-end p-4">
-                                <span class="text-xs text-cyan-300 font-mono bg-slate-900/90 px-3 py-1.5 rounded-lg border border-cyan-500/30 flex items-center gap-2">
-                                    <i class="fas fa-expand"></i> Expand full screen view
-                                </span>
-                            </div>
-                        </div>
-                        <p class="text-xs text-slate-400 mt-2 font-mono">
-                            <strong class="text-cyan-400">Granular HRBP Diagnostic:</strong> Absenteeism spell-frequency dispersion matrix (Bradford Factor Score) and identification of 141 employees below market compensation benchmarks (Compa-Ratio &lt; 1.0).
-                        </p>
-                    </div>
-
-                    <!-- View 3: What-If Simulator -->
-                    <div id="tab-whatif" class="tab-pane-wdl hidden">
-                        <div class="relative group rounded-xl overflow-hidden border border-slate-800 bg-slate-950 cursor-pointer"
-                             onclick="openLightbox('assets/dashboard_03_workforce_risk.png', 'Prescriptive What-If Simulator — Real-time DAX parameter modeling with Turnover Reduction, SLA Improvement, and USD Investment sliders, quantifying ROI and Payback.')">
-                            <img src="assets/dashboard_03_workforce_risk.png" alt="What-If Simulator Dashboard - Power BI"
-                                class="w-full h-auto object-cover group-hover:scale-[1.01] transition duration-300">
-                            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition flex items-end p-4">
-                                <span class="text-xs text-cyan-300 font-mono bg-slate-900/90 px-3 py-1.5 rounded-lg border border-cyan-500/30 flex items-center gap-2">
-                                    <i class="fas fa-expand"></i> Expand full screen view
-                                </span>
-                            </div>
-                        </div>
-                        <p class="text-xs text-slate-400 mt-2 font-mono">
-                            <strong class="text-cyan-400">Real-Time Prescriptive Simulator:</strong> Disconnected DAX parameter tables calculating Gross Savings ($6.44M), Net Benefit ($6.35M), dynamic ROI, and capital payback period (0.2 months).
-                        </p>
-                    </div>
-                </div>
-
-                <!-- Technical Breakdown: SQL, Modeling & DAX -->
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 pt-4 border-t border-slate-800/80">
-                    <div class="space-y-2">
-                        <div class="flex items-center gap-2 text-cyan-400 text-sm font-bold">
-                            <i class="fas fa-database"></i> SQL Queries & PostgreSQL Data Modeling
-                        </div>
-                        <p class="text-xs text-slate-300 leading-relaxed">
-                            Design of a Kimball Star Schema with central fact tables (<code class="text-cyan-300">Fact_Attendance_Logs</code>, <code class="text-cyan-300">Fact_Sla_Events</code>, <code class="text-cyan-300">Fact_Terminations</code>) and conformed dimensions structured in PostgreSQL.
-                        </p>
-                    </div>
-                    <div class="space-y-2">
-                        <div class="flex items-center gap-2 text-indigo-400 text-sm font-bold">
-                            <i class="fas fa-history"></i> SCD Type 2 Historical Tracking
-                        </div>
-                        <p class="text-xs text-slate-300 leading-relaxed">
-                            Granular tracking of historical organizational transitions (roles, salaries, departments) over time, ensuring audit integrity without loss of historical context.
-                        </p>
-                    </div>
-                    <div class="space-y-2">
-                        <div class="flex items-center gap-2 text-emerald-400 text-sm font-bold">
-                            <i class="fas fa-calculator"></i> Advanced DAX & P&L Analytics
-                        </div>
-                        <p class="text-xs text-slate-300 leading-relaxed">
-                            Mathematical modeling of complex metrics: quadratic Bradford Factor, compensation compa-ratio, SLA penalty amortization, and What-If financial simulations.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- Stack Tags -->
-                <div class="flex flex-wrap gap-2 pt-2 border-t border-slate-800/60">
-                    <span class="px-2.5 py-1 bg-slate-950 text-cyan-300 text-xs rounded-md border border-cyan-500/40 font-mono font-semibold">SQL</span>
-                    <span class="px-2.5 py-1 bg-slate-950 text-cyan-300 text-xs rounded-md border border-cyan-500/40 font-mono font-semibold">PostgreSQL</span>
-                    <span class="px-2.5 py-1 bg-slate-950 text-slate-300 text-xs rounded-md border border-slate-800 font-mono">Kimball Star Schema</span>
-                    <span class="px-2.5 py-1 bg-slate-950 text-slate-300 text-xs rounded-md border border-slate-800 font-mono">SCD Tipo 2</span>
-                    <span class="px-2.5 py-1 bg-slate-950 text-yellow-300 text-xs rounded-md border border-yellow-900/40 font-mono">Power BI (DAX)</span>
-                    <span class="px-2.5 py-1 bg-slate-950 text-emerald-300 text-xs rounded-md border border-emerald-950/60 font-mono">What-If Analysis</span>
-                    <span class="px-2.5 py-1 bg-slate-950 text-slate-300 text-xs rounded-md border border-slate-800 font-mono">People Analytics</span>
-                    <span class="px-2.5 py-1 bg-slate-950 text-indigo-300 text-xs rounded-md border border-indigo-950/60 font-mono">Python ETL</span>
-                </div>
-            </div>
-        </section>
-
-
-        <!-- ========================================================================= -->
-        <!-- CASE STUDY 2: IPS HEALTHCARE COMPLIANCE & AUDIT AUTOMATOR (PYTHON) -->
-        <!-- ========================================================================= -->
-        <section id="proyecto-software" class="space-y-8">
-            <!-- Section Header -->
-            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-slate-800/80 pb-6">
-                <div>
-                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-indigo-950/80 text-indigo-400 border border-indigo-800 text-xs font-mono mb-2">
-                        <i class="fas fa-terminal"></i> Software Engineering & Process Automation (ADSO)
-                    </div>
-                    <h2 class="text-3xl font-extrabold text-white tracking-tight">
-                        Automated Healthcare Audit & Notification System (IPS)
-                    </h2>
-                    <p class="text-slate-400 text-sm mt-1">
-                        Python pipeline for regulatory compliance audits (Res. 3100), dynamic Word (.docx) formal report generation, and automated executive email alert dispatch.
-                    </p>
-                </div>
-                <div class="flex items-center gap-3">
-                    <a href="https://github.com/rodriguezmendozaemmanuel5/IPS_Smart_Audit_-_Compliance_Bot" target="_blank"
-                        class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-indigo-500/10 border border-indigo-500/30 text-indigo-300 hover:bg-indigo-500/20 text-xs font-semibold transition">
-                        <i class="fab fa-github"></i> View Code & Modules <i class="fas fa-external-link-alt text-[10px]"></i>
-                    </a>
-                </div>
-            </div>
-
-            <!-- Main Project Card -->
-            <div class="glass-card rounded-2xl p-6 md:p-8 space-y-8">
-
-                <!-- Interactive Tabbed Gallery -->
-                <div class="space-y-4">
-                    <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-3">
-                        <div class="flex flex-wrap gap-2" id="tabs-ips">
-                            <button onclick="switchTabIps('tab-sheets', this)"
-                                class="tab-btn-alt active px-3.5 py-2 rounded-lg text-xs font-mono font-semibold border border-slate-800 text-slate-300 hover:text-white transition flex items-center gap-2">
-                                <i class="fas fa-table"></i> 1. Relational Data Model & Res. 3100 Matrix
-                            </button>
-                            <button onclick="switchTabIps('tab-docx', this)"
-                                class="tab-btn-alt px-3.5 py-2 rounded-lg text-xs font-mono font-semibold border border-slate-800 text-slate-300 hover:text-white transition flex items-center gap-2">
-                                <i class="fas fa-file-word"></i> 2. Word (.docx) Report Generator
-                            </button>
-                            <button onclick="switchTabIps('tab-mail', this)"
-                                class="tab-btn-alt px-3.5 py-2 rounded-lg text-xs font-mono font-semibold border border-slate-800 text-slate-300 hover:text-white transition flex items-center gap-2">
-                                <i class="fas fa-envelope"></i> 3. HTML Email Dispatcher (SMTP)
-                            </button>
-                        </div>
-                        <span class="text-xs text-slate-400 font-mono hidden lg:inline-flex items-center gap-1">
-                            <i class="fas fa-search-plus text-indigo-400"></i> Click screenshot to inspect in full HD
-                        </span>
-                    </div>
-
-                    <!-- View 1: Sheets Data Model / Res. 3100 Matrix -->
-                    <div id="tab-sheets" class="tab-pane-ips block space-y-3">
-                        <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
-                            <div class="relative group rounded-xl overflow-hidden border border-slate-800 bg-slate-950 cursor-pointer"
-                                 onclick="openLightbox('assets/db_modelo_sheets.png', 'IPS Control System v1.0 — Relational employee database, expiration tracking for criminal background checks, employment contracts, and occupational health exams.')">
-                                <img src="assets/db_modelo_sheets.png" alt="Staff database and compliance expirations" class="w-full h-44 object-cover object-top group-hover:scale-[1.03] transition">
-                                <div class="p-2 bg-slate-900/90 text-[11px] font-mono text-slate-300 border-t border-slate-800 flex items-center justify-between">
-                                    <span>Staff & Expirations Control</span>
-                                    <i class="fas fa-expand text-indigo-400"></i>
-                                </div>
-                            </div>
-                            <div class="relative group rounded-xl overflow-hidden border border-slate-800 bg-slate-950 cursor-pointer"
-                                 onclick="openLightbox('assets/db_modelo_sheets2.png', 'Resolution 3100 Compliance Matrix — Healthcare accreditation standards: Human Talent, Mandatory Committees, Medical Equipment, Pharmacy, Clinical Records.')">
-                                <img src="assets/db_modelo_sheets2.png" alt="Resolution 3100 Standards Matrix" class="w-full h-44 object-cover object-top group-hover:scale-[1.03] transition">
-                                <div class="p-2 bg-slate-900/90 text-[11px] font-mono text-slate-300 border-t border-slate-800 flex items-center justify-between">
-                                    <span>Res. 3100 Regulatory Matrix</span>
-                                    <i class="fas fa-expand text-indigo-400"></i>
-                                </div>
-                            </div>
-                            <div class="relative group rounded-xl overflow-hidden border border-slate-800 bg-slate-950 cursor-pointer"
-                                 onclick="openLightbox('assets/db_modelo_sheets3.png', 'Clinical Records Audit — Monthly compliance percentages, audit findings, and healthcare standard indicators.')">
-                                <img src="assets/db_modelo_sheets3.png" alt="Clinical records audit compliance" class="w-full h-44 object-cover object-top group-hover:scale-[1.03] transition">
-                                <div class="p-2 bg-slate-900/90 text-[11px] font-mono text-slate-300 border-t border-slate-800 flex items-center justify-between">
-                                    <span>Clinical Records Audit</span>
-                                    <i class="fas fa-expand text-indigo-400"></i>
-                                </div>
-                            </div>
-                        </div>
-                        <p class="text-xs text-slate-400 font-mono">
-                            <strong class="text-indigo-400">Data Ingestion & Business Rules Layer:</strong> Automated relational structure tracking clinical and administrative personnel against mandatory healthcare accreditation standards (Resolution 3100).
-                        </p>
-                    </div>
-
-                    <!-- View 2: Word (.docx) Report Generator -->
-                    <div id="tab-docx" class="tab-pane-ips hidden">
-                        <div class="relative group rounded-xl overflow-hidden border border-slate-800 bg-slate-950 cursor-pointer"
-                             onclick="openLightbox('assets/acta_word_dashboard.png', 'Official Audit Record dynamically generated in Python (.docx) with automated cutoff timestamp, system health state, and detailed regulatory standards review.')">
-                            <img src="assets/acta_word_dashboard.png" alt="Official Word Audit Report generated in Python"
-                                class="w-full h-auto object-cover group-hover:scale-[1.01] transition duration-300">
-                            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition flex items-end p-4">
-                                <span class="text-xs text-indigo-300 font-mono bg-slate-900/90 px-3 py-1.5 rounded-lg border border-indigo-500/30 flex items-center gap-2">
-                                    <i class="fas fa-expand"></i> Expand full screen view
-                                </span>
-                            </div>
-                        </div>
-                        <p class="text-xs text-slate-400 mt-2 font-mono">
-                            <strong class="text-indigo-400">Document Rendering Engine (.docx):</strong> Python script compiling operational metrics, detecting expired compliance certifications, and constructing executive audit minutes with branded formatting and structured tables.
-                        </p>
-                    </div>
-
-                    <!-- View 3: HTML Email Dispatcher -->
-                    <div id="tab-mail" class="tab-pane-ips hidden">
-                        <div class="relative group rounded-xl overflow-hidden border border-slate-800 bg-slate-950 cursor-pointer"
-                             onclick="openLightbox('assets/correo_notificacion_html.png', 'Automated Executive Email Notification — Responsive HTML template featuring daily audit digest and programmatically attached official Word report.')">
-                            <img src="assets/correo_notificacion_html.png" alt="Automated Daily Audit Email Report"
-                                class="w-full h-auto object-cover group-hover:scale-[1.01] transition duration-300">
-                            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition flex items-end p-4">
-                                <span class="text-xs text-indigo-300 font-mono bg-slate-900/90 px-3 py-1.5 rounded-lg border border-indigo-500/30 flex items-center gap-2">
-                                    <i class="fas fa-expand"></i> Expand full screen view
-                                </span>
-                            </div>
-                        </div>
-                        <p class="text-xs text-slate-400 mt-2 font-mono">
-                            <strong class="text-indigo-400">Asynchronous Notification Pipeline (SMTP):</strong> Automated dispatch of responsive HTML executive reports with the official audit document attached, eliminating manual reporting overhead.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- Python Backend Architecture & Modules -->
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 pt-4 border-t border-slate-800/80">
-                    <div class="space-y-2">
-                        <div class="flex items-center gap-2 text-indigo-400 text-sm font-bold">
-                            <i class="fas fa-code-branch"></i> Data Ingestion & Cleansing (Pandas)
-                        </div>
-                        <p class="text-xs text-slate-300 leading-relaxed">
-                            Modular ingestion of institutional spreadsheets, cross-validation of IDs, accreditation expiration dates, and logical inconsistency detection.
-                        </p>
-                    </div>
-                    <div class="space-y-2">
-                        <div class="flex items-center gap-2 text-cyan-400 text-sm font-bold">
-                            <i class="fas fa-file-invoice"></i> Dynamic Report Generation (python-docx)
-                        </div>
-                        <p class="text-xs text-slate-300 leading-relaxed">
-                            Automated data injection into formal audit templates, conditional styling for critical non-compliance alerts, and structured table generation.
-                        </p>
-                    </div>
-                    <div class="space-y-2">
-                        <div class="flex items-center gap-2 text-purple-400 text-sm font-bold">
-                            <i class="fas fa-paper-plane"></i> SMTP Distribution & Error Handling
-                        </div>
-                        <p class="text-xs text-slate-300 leading-relaxed">
-                            MIME multipart packaging with responsive HTML email body, programmatic authenticated attachments, and error logging for production reliability.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- Stack Tags -->
-                <div class="flex flex-wrap gap-2 pt-2 border-t border-slate-800/60">
-                    <span class="px-2.5 py-1 bg-slate-950 text-indigo-300 text-xs rounded-md border border-indigo-950/60 font-mono">Python 3.x</span>
-                    <span class="px-2.5 py-1 bg-slate-950 text-slate-300 text-xs rounded-md border border-slate-800 font-mono">Pandas</span>
-                    <span class="px-2.5 py-1 bg-slate-950 text-slate-300 text-xs rounded-md border border-slate-800 font-mono">OpenPyXL</span>
-                    <span class="px-2.5 py-1 bg-slate-950 text-cyan-300 text-xs rounded-md border border-cyan-950/60 font-mono">python-docx</span>
-                    <span class="px-2.5 py-1 bg-slate-950 text-slate-300 text-xs rounded-md border border-slate-800 font-mono">SMTP Automation</span>
-                    <span class="px-2.5 py-1 bg-slate-950 text-emerald-300 text-xs rounded-md border border-emerald-950/60 font-mono">Healthcare Res. 3100</span>
-                    <span class="px-2.5 py-1 bg-slate-950 text-slate-300 text-xs rounded-md border border-slate-800 font-mono">ETL & Data Quality</span>
-                </div>
-            </div>
-        </section>
-
-
-        <!-- ========================================================================= -->
-        <!-- SECTION: SUPERHUB ENTERPRISE (RPA & OCR PLATFORM)                         -->
-        <!-- ========================================================================= -->
-        <section id="proyecto-superhub" class="space-y-8">
-            <!-- Section Header -->
-            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-slate-800/80 pb-6">
-                <div>
-                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-emerald-950/80 text-emerald-400 border border-emerald-800 text-xs font-mono mb-2">
-                        <i class="fas fa-bolt"></i> Full-Stack RPA, OCR &amp; PostgreSQL JSONB (SENA ADSO 3388942)
-                    </div>
-                    <h2 class="text-3xl font-extrabold text-white tracking-tight">
-                        SuperHUB Enterprise — Power Utility Invoice Extractor
-                    </h2>
-                    <p class="text-slate-400 text-sm mt-1">
-                        Automated invoice extraction across 12 Colombian power utilities, OpenCV + Tesseract OCR pipeline, PostgreSQL 15+ JSONB persistence, SHA-256 deduplication, and 5-view SPA with Light/Dark/System themes.
-                    </p>
-                </div>
-                <div class="flex items-center gap-3">
-                    <a href="https://github.com/rodriguezmendozaemmanuel5/superhub-enterprise" target="_blank"
-                        class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 hover:bg-emerald-500/20 text-xs font-semibold transition">
-                        <i class="fab fa-github"></i> View Code &amp; Docs <i class="fas fa-external-link-alt text-[10px]"></i>
-                    </a>
-                </div>
-            </div>
-
-            <!-- Main Project Card -->
-            <div class="glass-card rounded-2xl p-6 md:p-8 space-y-8">
-
-                <!-- Interactive Tabbed Gallery -->
-                <div class="space-y-4">
-                    <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-3">
-                        <div class="flex flex-wrap gap-2" id="tabs-sh">
-                            <button onclick="switchTabSuperhub('tab-sh-overview', this)"
-                                class="tab-btn active px-3.5 py-2 rounded-lg text-xs font-mono font-semibold border border-slate-800 text-slate-300 hover:text-white transition flex items-center gap-2">
-                                <i class="fas fa-chart-line"></i> 1. Analytics Dashboard &amp; JWT Auth
-                            </button>
-                            <button onclick="switchTabSuperhub('tab-sh-rpa', this)"
-                                class="tab-btn px-3.5 py-2 rounded-lg text-xs font-mono font-semibold border border-slate-800 text-slate-300 hover:text-white transition flex items-center gap-2">
-                                <i class="fas fa-robot"></i> 2. RPA Extraction &amp; OCR Vault
-                            </button>
-                            <button onclick="switchTabSuperhub('tab-sh-system', this)"
-                                class="tab-btn px-3.5 py-2 rounded-lg text-xs font-mono font-semibold border border-slate-800 text-slate-300 hover:text-white transition flex items-center gap-2">
-                                <i class="fas fa-server"></i> 3. System Health &amp; PG Maintenance
-                            </button>
-                        </div>
-                        <span class="text-xs text-slate-400 font-mono hidden lg:inline-flex items-center gap-1">
-                            <i class="fas fa-search-plus text-emerald-400"></i> Click screenshot to inspect in full HD
-                        </span>
-                    </div>
-
-                    <!-- View 1: Dashboard & Login -->
-                    <div id="tab-sh-overview" class="tab-pane-sh block space-y-3">
-                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                            <div class="relative group rounded-xl overflow-hidden border border-slate-800 bg-slate-950 cursor-pointer"
-                                 onclick="openLightbox('assets/superhub_dashboard.png', 'SuperHUB Enterprise — Analytical Dashboard displaying 12 demo invoices across 12 Colombian power utilities with 91.7% OCR success rate.')">
-                                <img src="assets/superhub_dashboard.png" alt="SuperHUB Analytical Dashboard" class="w-full h-56 object-cover object-top group-hover:scale-[1.02] transition">
-                                <div class="p-2.5 bg-slate-900/90 text-[11px] font-mono text-slate-300 border-t border-slate-800 flex items-center justify-between">
-                                    <span>Analytical Dashboard (12 Utilities · 91.7% OCR)</span>
-                                    <i class="fas fa-expand text-emerald-400"></i>
-                                </div>
-                            </div>
-                            <div class="relative group rounded-xl overflow-hidden border border-slate-800 bg-slate-950 cursor-pointer"
-                                 onclick="openLightbox('assets/superhub_login.png', 'SuperHUB Enterprise — JWT (HS256) authenticated portal with environment-enforced secrets, strict CORS, and Light/Dark/System theme support.')">
-                                <img src="assets/superhub_login.png" alt="SuperHUB JWT Login Screen" class="w-full h-56 object-cover object-top group-hover:scale-[1.02] transition">
-                                <div class="p-2.5 bg-slate-900/90 text-[11px] font-mono text-slate-300 border-t border-slate-800 flex items-center justify-between">
-                                    <span>JWT Auth &amp; Security Hardened Entry</span>
-                                    <i class="fas fa-expand text-emerald-400"></i>
-                                </div>
-                            </div>
-                        </div>
-                        <p class="text-xs text-slate-400 font-mono">
-                            <strong class="text-emerald-400">Executive Telemetry &amp; Access Control:</strong> End-to-end validated in controlled environment (12 invoices, 12 utilities, 91.7% OCR accuracy); client pilot scheduled for 2027.
-                        </p>
-                    </div>
-
-                    <!-- View 2: RPA Extraction & OCR Vault -->
-                    <div id="tab-sh-rpa" class="tab-pane-sh hidden space-y-3">
-                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                            <div class="relative group rounded-xl overflow-hidden border border-slate-800 bg-slate-950 cursor-pointer"
-                                 onclick="openLightbox('assets/superhub_extraccion.png', 'Extraction Center — Real-time HTTP log streaming for 12 headless utility RPA bots with %PDF- signature validation and transactional rollback.')">
-                                <img src="assets/superhub_extraccion.png" alt="SuperHUB Extraction Center" class="w-full h-56 object-cover object-top group-hover:scale-[1.02] transition">
-                                <div class="p-2.5 bg-slate-900/90 text-[11px] font-mono text-slate-300 border-t border-slate-800 flex items-center justify-between">
-                                    <span>Extraction Center &amp; Live Bot Streaming</span>
-                                    <i class="fas fa-expand text-emerald-400"></i>
-                                </div>
-                            </div>
-                            <div class="relative group rounded-xl overflow-hidden border border-slate-800 bg-slate-950 cursor-pointer"
-                                 onclick="openLightbox('assets/superhub_boveda_ocr.png', 'OCR Invoice Vault — Extracted fields stored in PostgreSQL JSONB with SHA-256 deduplication, confidence thresholds, and .xlsx/.csv export.')">
-                                <img src="assets/superhub_boveda_ocr.png" alt="SuperHUB OCR Invoice Vault" class="w-full h-56 object-cover object-top group-hover:scale-[1.02] transition">
-                                <div class="p-2.5 bg-slate-900/90 text-[11px] font-mono text-slate-300 border-t border-slate-800 flex items-center justify-between">
-                                    <span>OCR Invoice Vault &amp; .xlsx/.csv Export</span>
-                                    <i class="fas fa-expand text-emerald-400"></i>
-                                </div>
-                            </div>
-                        </div>
-                        <p class="text-xs text-slate-400 font-mono">
-                            <strong class="text-emerald-400">RPA &amp; Computer Vision Pipeline:</strong> OpenCV preprocessing + Tesseract OCR extracting structured billing entities into PostgreSQL 15+ <code>JSONB</code> with confidence-based review states.
-                        </p>
-                    </div>
-
-                    <!-- View 3: System Health -->
-                    <div id="tab-sh-system" class="tab-pane-sh hidden">
-                        <div class="relative group rounded-xl overflow-hidden border border-slate-800 bg-slate-950 cursor-pointer"
-                             onclick="openLightbox('assets/superhub_sistema.png', 'System Status &amp; Configuration — Health monitoring, PostgreSQL 15+ backup verification (pg_dump), and automated log retention policies.')">
-                            <img src="assets/superhub_sistema.png" alt="SuperHUB System Health View"
-                                class="w-full h-auto object-cover group-hover:scale-[1.01] transition duration-300">
-                            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition flex items-end p-4">
-                                <span class="text-xs text-emerald-300 font-mono bg-slate-900/90 px-3 py-1.5 rounded-lg border border-emerald-500/30 flex items-center gap-2">
-                                    <i class="fas fa-expand"></i> Expand full screen view
-                                </span>
-                            </div>
-                        </div>
-                        <p class="text-xs text-slate-400 mt-2 font-mono">
-                            <strong class="text-emerald-400">Database Reliability &amp; Retention:</strong> Automated <code>pg_dump</code> backups with restore verification (<code>pg_maintenance.py</code>) and stored-procedure log archiving (<code>sp_archivar_logs_extraccion</code>).
-                        </p>
-                    </div>
-                </div>
-
-                <!-- Architecture & Team Highlights -->
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 pt-4 border-t border-slate-800/80">
-                    <div class="space-y-2">
-                        <div class="flex items-center gap-2 text-emerald-400 text-sm font-bold">
-                            <i class="fas fa-robot"></i> 12 Utility RPA Bots
-                        </div>
-                        <p class="text-xs text-slate-300 leading-relaxed">
-                            Dedicated headless bots (Afinia, Air-e, Cedenar, Celsia, CENS, CEO, CHEC, EEP, Electrocaquetá, Electrohuila, Enerca, ESSA) with shared transactional persistence.
-                        </p>
-                    </div>
-                    <div class="space-y-2">
-                        <div class="flex items-center gap-2 text-cyan-400 text-sm font-bold">
-                            <i class="fas fa-eye"></i> OpenCV + Tesseract OCR
-                        </div>
-                        <p class="text-xs text-slate-300 leading-relaxed">
-                            Adaptive binarization, deskewing, and entity parsing into PostgreSQL 15+ <code>JSONB</code> with SHA-256 deduplication and <code>.xlsx</code> / <code>.csv</code> export.
-                        </p>
-                    </div>
-                    <div class="space-y-2">
-                        <div class="flex items-center gap-2 text-indigo-400 text-sm font-bold">
-                            <i class="fas fa-users"></i> SENA ADSO Team (Ficha 3388942)
-                        </div>
-                        <p class="text-xs text-slate-300 leading-relaxed">
-                            Co-authored by <strong>Emmanuel Rodríguez Mendoza</strong>, <strong>Jeison Jair Campos Galindo</strong>, and <strong>Rodrigo Jiménez Avella</strong>. Client pilot scheduled for 2027.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- Stack Tags -->
-                <div class="flex flex-wrap gap-2 pt-2 border-t border-slate-800/60">
-                    <span class="px-2.5 py-1 bg-slate-950 text-emerald-300 text-xs rounded-md border border-emerald-950/60 font-mono">FastAPI &amp; Uvicorn</span>
-                    <span class="px-2.5 py-1 bg-slate-950 text-cyan-300 text-xs rounded-md border border-cyan-950/60 font-mono">PostgreSQL 15+ (JSONB)</span>
-                    <span class="px-2.5 py-1 bg-slate-950 text-slate-300 text-xs rounded-md border border-slate-800 font-mono">Selenium / RPA</span>
-                    <span class="px-2.5 py-1 bg-slate-950 text-slate-300 text-xs rounded-md border border-slate-800 font-mono">OpenCV &amp; Tesseract OCR</span>
-                    <span class="px-2.5 py-1 bg-slate-950 text-indigo-300 text-xs rounded-md border border-indigo-950/60 font-mono">SHA-256 &amp; JWT</span>
-                    <span class="px-2.5 py-1 bg-slate-950 text-slate-300 text-xs rounded-md border border-slate-800 font-mono">pg_dump &amp; Retention</span>
-                    <span class="px-2.5 py-1 bg-slate-950 text-slate-300 text-xs rounded-md border border-slate-800 font-mono">Docker &amp; RabbitMQ</span>
-                </div>
-            </div>
-        </section>
-
-        <!-- ========================================================================= -->
-        <!-- SECTION: TECHNICAL SKILLS & COMPETENCIES MATRIX -->
-        <!-- ========================================================================= -->
-        <section id="habilidades" class="space-y-8">
-            <div class="border-b border-slate-800/80 pb-4">
-                <span class="text-xs font-mono text-cyan-400 uppercase tracking-wider">Proven Expertise</span>
-                <h2 class="text-3xl font-extrabold text-white tracking-tight">Technical Competencies & Methodologies</h2>
-                <p class="text-slate-400 text-sm mt-1">Technology ecosystem focused on data analytics, SQL querying, and process automation.</p>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-
-                <!-- Card 1: SQL, Data Analytics & BI -->
-                <div class="glass-card rounded-2xl p-6 space-y-4">
-                    <div class="w-10 h-10 rounded-xl bg-cyan-950/80 border border-cyan-500/40 flex items-center justify-center text-cyan-400 text-lg">
-                        <i class="fas fa-database"></i>
-                    </div>
-                    <h3 class="text-lg font-bold text-white">SQL & Business Intelligence</h3>
-                    <ul class="space-y-2.5 text-xs text-slate-300 font-mono">
-                        <li class="flex items-center gap-2"><i class="fas fa-check text-cyan-400 text-[10px]"></i> <strong class="text-cyan-300">SQL & PostgreSQL:</strong> Joins, Aggregations, Views, DDL/DML</li>
-                        <li class="flex items-center gap-2"><i class="fas fa-check text-cyan-400 text-[10px]"></i> Power BI (Data Modeling & Advanced DAX)</li>
-                        <li class="flex items-center gap-2"><i class="fas fa-check text-cyan-400 text-[10px]"></i> Kimball Dimensional Modeling (Star Schema)</li>
-                        <li class="flex items-center gap-2"><i class="fas fa-check text-cyan-400 text-[10px]"></i> Slowly Changing Dimensions (SCD Type 2)</li>
-                        <li class="flex items-center gap-2"><i class="fas fa-check text-cyan-400 text-[10px]"></i> Parameters & What-If Scenario Simulation</li>
-                    </ul>
-                </div>
-
-                <!-- Card 2: Software & Python Backend -->
-                <div class="glass-card rounded-2xl p-6 space-y-4">
-                    <div class="w-10 h-10 rounded-xl bg-indigo-950/80 border border-indigo-800 flex items-center justify-center text-indigo-400 text-lg">
-                        <i class="fas fa-code"></i>
-                    </div>
-                    <h3 class="text-lg font-bold text-white">Software & Automation</h3>
-                    <ul class="space-y-2.5 text-xs text-slate-300 font-mono">
-                        <li class="flex items-center gap-2"><i class="fas fa-check text-indigo-400 text-[10px]"></i> Python 3.x (Modular Programming & OOP)</li>
-                        <li class="flex items-center gap-2"><i class="fas fa-check text-indigo-400 text-[10px]"></i> Pandas, OpenPyXL (ETL & Transformation)</li>
-                        <li class="flex items-center gap-2"><i class="fas fa-check text-indigo-400 text-[10px]"></i> python-docx (Automated Report Generation)</li>
-                        <li class="flex items-center gap-2"><i class="fas fa-check text-indigo-400 text-[10px]"></i> SMTP & HTML Email Automation</li>
-                        <li class="flex items-center gap-2"><i class="fas fa-check text-indigo-400 text-[10px]"></i> Git & GitHub Version Control</li>
-                    </ul>
-                </div>
-
-                <!-- Card 3: Business & Domain Expertise -->
-                <div class="glass-card rounded-2xl p-6 space-y-4">
-                    <div class="w-10 h-10 rounded-xl bg-emerald-950/80 border border-emerald-800 flex items-center justify-center text-emerald-400 text-lg">
-                        <i class="fas fa-briefcase"></i>
-                    </div>
-                    <h3 class="text-lg font-bold text-white">Business & People Analytics</h3>
-                    <ul class="space-y-2.5 text-xs text-slate-300 font-mono">
-                        <li class="flex items-center gap-2"><i class="fas fa-check text-emerald-400 text-[10px]"></i> Financial P&L Impact & Retention Cost Quantification</li>
-                        <li class="flex items-center gap-2"><i class="fas fa-check text-emerald-400 text-[10px]"></i> Bradford Factor & Absenteeism Diagnostics</li>
-                        <li class="flex items-center gap-2"><i class="fas fa-check text-emerald-400 text-[10px]"></i> Compensation Parity & Compa-Ratio</li>
-                        <li class="flex items-center gap-2"><i class="fas fa-check text-emerald-400 text-[10px]"></i> Healthcare Accreditation Standards (Res. 3100)</li>
-                        <li class="flex items-center gap-2"><i class="fas fa-check text-emerald-400 text-[10px]"></i> Software Analysis and Development (ADSO)</li>
-                    </ul>
-                </div>
-
-            </div>
-        </section>
-
-
-        <!-- ========================================================================= -->
-        <!-- SECTION: ABOUT ME / VALUE PROPOSITION FOR RECRUITERS -->
-        <!-- ========================================================================= -->
-        <section id="sobre-mi" class="glass-card rounded-2xl p-8 md:p-10 space-y-6">
-            <div class="max-w-3xl space-y-4">
-                <span class="text-xs font-mono text-cyan-400 uppercase tracking-wider">Professional Profile</span>
-                <h2 class="text-3xl font-extrabold text-white tracking-tight">
-                    Why does my profile stand out to data and technology teams?
+            <div class="flex flex-col lg:flex-row justify-between items-start gap-8 mb-16">
+                <h2 class="font-sans font-medium text-[#000000] leading-[1.02] tracking-[-0.03em]"
+                    style="font-size: clamp(3rem, 6vw, 6.25rem);">
+                    Impressive Works
                 </h2>
-                <div class="text-slate-300 text-sm sm:text-base leading-relaxed space-y-3 font-normal">
-                    <p>
-                        There is often a disconnect between technical professionals who write code and those who grasp business operations and financial statements. My value proposition lies precisely in <strong>bridging that gap</strong>:
-                    </p>
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
-                        <div class="p-4 rounded-xl bg-slate-950/70 border border-slate-800 space-y-1.5">
-                            <div class="text-cyan-400 font-bold text-sm flex items-center gap-2">
-                                <i class="fas fa-chart-pie"></i> Quantitative & P&L Mindset
-                            </div>
-                            <p class="text-xs text-slate-400">
-                                I don't build superficial dashboards: I develop analytical models that quantify multimillion-dollar cost savings, optimize workforce allocation, and demonstrate clear ROI for executive leadership.
-                            </p>
-                        </div>
-                        <div class="p-4 rounded-xl bg-slate-950/70 border border-slate-800 space-y-1.5">
-                            <div class="text-indigo-400 font-bold text-sm flex items-center gap-2">
-                                <i class="fas fa-cogs"></i> Hands-On Technical Execution
-                            </div>
-                            <p class="text-xs text-slate-400">
-                                I leverage advanced SQL and PostgreSQL to extract and shape data, build Python scripts to automate business rules and operational workflows, and craft executive Power BI dashboards that guide strategic decisions.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-
-        <!-- ========================================================================= -->
-        <!-- SECTION: CONTACT & CALL TO ACTION -->
-        <!-- ========================================================================= -->
-        <section id="contacto" class="text-center space-y-6 py-8">
-            <div class="max-w-2xl mx-auto space-y-3">
-                <span class="text-xs font-mono text-cyan-400 uppercase tracking-wider">Get in Touch</span>
-                <h2 class="text-3xl sm:text-4xl font-extrabold text-white">
-                    Interested in discussing how I can add value to your team?
-                </h2>
-                <p class="text-slate-400 text-sm sm:text-base">
-                    Open to technical interviews, career opportunities, and consulting projects in People Analytics, Business Intelligence, and Python Automation.
+                <p class="font-display font-light text-[18px] md:text-[20px] leading-[1.45] uppercase tracking-[0.02em] text-[#000000] max-w-[430px] lg:pt-4">
+                    HERE’S A SELECTION OF PROJECTS THAT SHOWCASE MY PASSION FOR DATA ENGINEERING, BI, AND AUTOMATION.
                 </p>
             </div>
 
-            <div class="flex flex-wrap justify-center gap-4 pt-2">
-                <a href="mailto:rodriguezmendozaemmanuel5@gmail.com"
-                    class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-bold text-sm shadow-[0_0_30px_rgba(6,182,212,0.3)] transition">
-                    <i class="fas fa-envelope text-slate-950"></i> Send an Email
-                </a>
-                <a href="https://www.linkedin.com/in/emmanuel-rodríguez-mendoza-aa638a220" target="_blank"
-                    class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-slate-900 border border-slate-700 hover:border-cyan-500 text-slate-200 text-sm font-semibold transition">
-                    <i class="fab fa-linkedin text-cyan-400"></i> Connect on LinkedIn
-                </a>
-                <a href="https://github.com/rodriguezmendozaemmanuel5" target="_blank"
-                    class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-slate-900 border border-slate-700 hover:border-cyan-500 text-slate-200 text-sm font-semibold transition">
-                    <i class="fab fa-github text-white"></i> Explore GitHub
+            <!-- 2x2 Project Grid -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
+
+                <!-- Card 1: Workforce Dynamic Lens -->
+                <article role="button" tabindex="0" data-project-id="workforce-dynamic-lens"
+                         class="group cursor-pointer space-y-5 focus:outline-none">
+                    <div class="relative aspect-[16/10] w-full rounded-[42px] overflow-hidden bg-[#000000] border border-black/10">
+                        <img src="assets/dashboard_01_hr_overview.png" alt="Workforce Dynamic Lens — Power BI Executive Overview"
+                             class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]">
+                        <div class="absolute top-5 left-5 px-4 py-1.5 rounded-full bg-black/75 backdrop-blur-sm text-white font-mono text-xs">
+                            People Analytics • Power BI &amp; DAX
+                        </div>
+                    </div>
+                    <div class="flex items-center justify-between gap-4 px-2">
+                        <div class="flex items-center gap-4">
+                            <span class="w-12 h-12 shrink-0 rounded-full border border-[#000000] flex items-center justify-center text-[#000000] group-hover:bg-[#000000] group-hover:text-[#FFFFFF] transition">
+                                <svg class="w-5 h-5 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                                     viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                                    <polyline points="7 7 17 7 17 17"></polyline>
+                                </svg>
+                            </span>
+                            <h3 class="font-sans font-normal text-[24px] md:text-[34px] text-[#000000] tracking-tight">
+                                Workforce Dynamic Lens
+                            </h3>
+                        </div>
+                        <span class="hidden sm:inline font-mono text-xs text-[#7E7E7E]">$6.44M P&amp;L</span>
+                    </div>
+                </article>
+
+                <!-- Card 2: SuperHUB Enterprise RPA & OCR -->
+                <article role="button" tabindex="0" data-project-id="superhub-rpa-ocr"
+                         class="group cursor-pointer space-y-5 focus:outline-none">
+                    <div class="relative aspect-[16/10] w-full rounded-[42px] overflow-hidden bg-[#000000] border border-black/10">
+                        <img src="assets/superhub_dashboard.png" alt="SuperHUB Enterprise RPA & OCR"
+                             class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
+                             onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden'); this.nextElementSibling.classList.add('flex');">
+                        <!-- Editorial Vector Fallback if Dashboard.png not yet uploaded -->
+                        <div class="hidden w-full h-full bg-[#000000] p-10 flex-col justify-between text-white">
+                            <div class="flex items-center justify-between">
+                                <span class="font-mono text-xs text-[#7E7E7E] uppercase tracking-widest">RPA • OpenCV • Tesseract</span>
+                                <span class="w-3 h-3 rounded-full bg-[#455CE9]"></span>
+                            </div>
+                            <div class="my-auto flex items-center justify-center">
+                                <svg class="w-40 h-40 text-white/90" viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <rect x="20" y="20" width="120" height="120" rx="24" stroke="currentColor" stroke-width="2" stroke-dasharray="6 6"/>
+                                    <rect x="44" y="44" width="72" height="72" rx="14" fill="#1E1E1E" stroke="#455CE9" stroke-width="2.5"/>
+                                    <path d="M62 80H98M80 62V98" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+                                    <circle cx="44" cy="44" r="5" fill="#FFFFFF"/>
+                                    <circle cx="116" cy="44" r="5" fill="#FFFFFF"/>
+                                    <circle cx="44" cy="116" r="5" fill="#FFFFFF"/>
+                                    <circle cx="116" cy="116" r="5" fill="#FFFFFF"/>
+                                </svg>
+                            </div>
+                            <div class="font-mono text-xs text-[#AAAAAA] flex items-center justify-between">
+                                <span>5 Interactive Modules</span>
+                                <span>Click to Inspect →</span>
+                            </div>
+                        </div>
+                        <div class="absolute top-5 left-5 px-4 py-1.5 rounded-full bg-black/75 backdrop-blur-sm text-white font-mono text-xs">
+                            Python RPA • Computer Vision &amp; OCR
+                        </div>
+                    </div>
+                    <div class="flex items-center justify-between gap-4 px-2">
+                        <div class="flex items-center gap-4">
+                            <span class="w-12 h-12 shrink-0 rounded-full border border-[#000000] flex items-center justify-center text-[#000000] group-hover:bg-[#000000] group-hover:text-[#FFFFFF] transition">
+                                <svg class="w-5 h-5 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                                     viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                                    <polyline points="7 7 17 7 17 17"></polyline>
+                                </svg>
+                            </span>
+                            <h3 class="font-sans font-normal text-[24px] md:text-[34px] text-[#000000] tracking-tight">
+                                SuperHUB Enterprise RPA &amp; OCR
+                            </h3>
+                        </div>
+                        <span class="hidden sm:inline font-mono text-xs text-[#7E7E7E]">OCR Vault</span>
+                    </div>
+                </article>
+
+                <!-- Card 3: IPS Healthcare Audit Bot (Res. 3100) -->
+                <article role="button" tabindex="0" data-project-id="ips-audit-bot"
+                         class="group cursor-pointer space-y-5 focus:outline-none">
+                    <div class="relative aspect-[16/10] w-full rounded-[42px] overflow-hidden bg-[#000000] border border-black/10">
+                        <img src="assets/acta_word_dashboard.png" alt="IPS Healthcare Audit Bot — Automated Word Report"
+                             class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]">
+                        <div class="absolute top-5 left-5 px-4 py-1.5 rounded-full bg-black/75 backdrop-blur-sm text-white font-mono text-xs">
+                            Python Automation • Res. 3100
+                        </div>
+                    </div>
+                    <div class="flex items-center justify-between gap-4 px-2">
+                        <div class="flex items-center gap-4">
+                            <span class="w-12 h-12 shrink-0 rounded-full border border-[#000000] flex items-center justify-center text-[#000000] group-hover:bg-[#000000] group-hover:text-[#FFFFFF] transition">
+                                <svg class="w-5 h-5 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                                     viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                                    <polyline points="7 7 17 7 17 17"></polyline>
+                                </svg>
+                            </span>
+                            <h3 class="font-sans font-normal text-[24px] md:text-[34px] text-[#000000] tracking-tight">
+                                IPS Healthcare Audit Bot (Res. 3100)
+                            </h3>
+                        </div>
+                        <span class="hidden sm:inline font-mono text-xs text-[#7E7E7E]">100% Auto</span>
+                    </div>
+                </article>
+
+                <!-- Card 4: People Analytics & Kimball DWH (Solid #000000 Star Schema Vector Emblem) -->
+                <article role="button" tabindex="0" data-project-id="kimball-dwh"
+                         class="group cursor-pointer space-y-5 focus:outline-none">
+                    <div class="relative aspect-[16/10] w-full rounded-[42px] overflow-hidden bg-[#000000] border border-black/10 p-8 md:p-12 flex flex-col justify-between text-white">
+                        <div class="flex items-center justify-between">
+                            <span class="px-4 py-1.5 rounded-full bg-[#1E1E1E] border border-[#262626] font-mono text-xs text-[#D4D4D4]">
+                                PostgreSQL • Kimball Star Schema
+                            </span>
+                            <span class="font-mono text-xs text-[#7E7E7E]">SCD Type 2</span>
+                        </div>
+
+                        <!-- Crisp SQL / Kimball Star Schema Vector Emblem -->
+                        <div class="my-auto flex items-center justify-center py-4">
+                            <svg class="w-full max-w-[340px] h-auto transition-transform duration-500 group-hover:scale-[1.04]"
+                                 viewBox="0 0 360 180" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Kimball Star Schema Diagram">
+                                <!-- Connector Lines -->
+                                <line x1="180" y1="90" x2="66" y2="38" stroke="#455CE9" stroke-width="2" stroke-dasharray="4 4"/>
+                                <line x1="180" y1="90" x2="294" y2="38" stroke="#455CE9" stroke-width="2" stroke-dasharray="4 4"/>
+                                <line x1="180" y1="90" x2="66" y2="142" stroke="#455CE9" stroke-width="2" stroke-dasharray="4 4"/>
+                                <line x1="180" y1="90" x2="294" y2="142" stroke="#455CE9" stroke-width="2" stroke-dasharray="4 4"/>
+
+                                <!-- Dimension Nodes -->
+                                <rect x="14" y="18" width="104" height="38" rx="12" fill="#141414" stroke="#262626" stroke-width="1.5"/>
+                                <text x="66" y="41" fill="#D4D4D4" font-family="IBM Plex Mono, monospace" font-size="10" text-anchor="middle">DIM_EMPLOYEE</text>
+
+                                <rect x="242" y="18" width="104" height="38" rx="12" fill="#141414" stroke="#262626" stroke-width="1.5"/>
+                                <text x="294" y="41" fill="#D4D4D4" font-family="IBM Plex Mono, monospace" font-size="10" text-anchor="middle">DIM_DATE</text>
+
+                                <rect x="14" y="124" width="104" height="38" rx="12" fill="#141414" stroke="#262626" stroke-width="1.5"/>
+                                <text x="66" y="147" fill="#D4D4D4" font-family="IBM Plex Mono, monospace" font-size="10" text-anchor="middle">DIM_DEPT</text>
+
+                                <rect x="242" y="124" width="104" height="38" rx="12" fill="#141414" stroke="#262626" stroke-width="1.5"/>
+                                <text x="294" y="147" fill="#D4D4D4" font-family="IBM Plex Mono, monospace" font-size="10" text-anchor="middle">DIM_SLA</text>
+
+                                <!-- Central Fact Table -->
+                                <rect x="118" y="64" width="124" height="52" rx="16" fill="#1E1E1E" stroke="#455CE9" stroke-width="2"/>
+                                <text x="180" y="86" fill="#FFFFFF" font-family="IBM Plex Mono, monospace" font-size="11" font-weight="500" text-anchor="middle">FACT_WORKFORCE</text>
+                                <text x="180" y="103" fill="#AAAAAA" font-family="IBM Plex Mono, monospace" font-size="9" text-anchor="middle">SQL • SCD TYPE 2</text>
+                            </svg>
+                        </div>
+
+                        <div class="flex items-center justify-between font-mono text-xs text-[#7E7E7E]">
+                            <span>4,500+ Employees • Conformed Views</span>
+                            <span class="text-white/80 group-hover:text-white transition">Inspect Schema →</span>
+                        </div>
+                    </div>
+                    <div class="flex items-center justify-between gap-4 px-2">
+                        <div class="flex items-center gap-4">
+                            <span class="w-12 h-12 shrink-0 rounded-full border border-[#000000] flex items-center justify-center text-[#000000] group-hover:bg-[#000000] group-hover:text-[#FFFFFF] transition">
+                                <svg class="w-5 h-5 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                                     viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                                    <polyline points="7 7 17 7 17 17"></polyline>
+                                </svg>
+                            </span>
+                            <h3 class="font-sans font-normal text-[24px] md:text-[34px] text-[#000000] tracking-tight">
+                                People Analytics &amp; Kimball DWH
+                            </h3>
+                        </div>
+                        <span class="hidden sm:inline font-mono text-xs text-[#7E7E7E]">PostgreSQL</span>
+                    </div>
+                </article>
+
+            </div>
+
+            <!-- Centered Pill CTA -> projects.html -->
+            <div class="mt-20 flex justify-center">
+                <a href="projects.html"
+                   class="rounded-full border border-[#AEAEAE] px-9 py-3.5 inline-flex items-center gap-3 hover:border-[#000000] hover:bg-[#000000] hover:text-[#FFFFFF] transition group">
+                    <span class="w-[10px] h-[10px] rounded-full bg-[#000000] group-hover:bg-[#FFFFFF] transition"></span>
+                    <span class="font-sans font-normal text-[20px]">Explore more</span>
                 </a>
             </div>
-        </section>
+        </div>
+    </section>
 
-    </main>
+    <!-- ========================================================================= -->
+    <!-- 4. LIGHT CONTACT SECTION (#FFFFFF + #455CE9 MAGNETIC CIRCLE CTA) -->
+    <!-- ========================================================================= -->
+    <section id="contact" class="bg-[#FFFFFF] px-6 md:px-16 lg:px-32 py-20 relative">
+        <div class="max-w-[1680px] mx-auto">
+            <p class="font-mono text-[18px] md:text-[20px] text-[#000000] mb-6">
+                That's all for now.
+            </p>
+            <h2 class="font-sans font-normal text-[#000000] leading-[1.08] tracking-[-0.03em]"
+                style="font-size: clamp(2.5rem, 5vw, 4.8rem);">
+                Got a project in mind?<br>Let’s talk
+            </h2>
 
-    <!-- FOOTER -->
-    <footer class="max-w-6xl mx-auto border-t border-slate-800/80 py-10 px-6 text-center text-slate-500 text-xs space-y-2">
-        <p>© 2026 Emmanuel Rodríguez Mendoza. Technical portfolio deployed on GitHub Pages.</p>
-        <p class="font-mono text-[11px] text-slate-600">Built with semantic HTML5, Tailwind CSS, and vanilla JavaScript.</p>
+            <!-- Horizontal Rule + Overlapping #455CE9 Magnetic Circular CTA -->
+            <div class="relative border-t border-[#000000] my-20 md:my-24">
+                <a href="mailto:rodriguezmendozaemmanuel5@gmail.com"
+                   class="magnetic-btn absolute right-4 md:right-20 top-0 -translate-y-1/2 w-[180px] h-[180px] md:w-[240px] md:h-[240px] rounded-full bg-[#455CE9] hover:bg-[#364bd4] text-[#FFFFFF] flex items-center justify-center font-display font-medium text-[20px] md:text-[24px] shadow-2xl">
+                    Get in touch
+                </a>
+            </div>
+
+            <!-- Contact Metadata -->
+            <div class="pt-12 md:pt-4 flex flex-col sm:flex-row sm:items-center gap-8 sm:gap-16">
+                <div class="space-y-1">
+                    <div class="font-sans text-[15px] text-[#7E7E7E]">Email:</div>
+                    <a href="mailto:rodriguezmendozaemmanuel5@gmail.com"
+                       class="font-sans text-[18px] md:text-[20px] text-[#000000] hover:text-[#455CE9] transition break-all">
+                        rodriguezmendozaemmanuel5@gmail.com
+                    </a>
+                </div>
+                <div class="space-y-1">
+                    <div class="font-sans text-[15px] text-[#7E7E7E]">Location:</div>
+                    <div class="font-sans text-[18px] md:text-[20px] text-[#000000]">
+                        Colombia • Remote &amp; Relocation Ready
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================================================= -->
+    <!-- 5. DARK SIGNATURE FOOTER (#000000) -->
+    <!-- ========================================================================= -->
+    <footer class="bg-[#000000] text-[#FFFFFF] px-6 md:px-16 pt-16 pb-32 relative overflow-hidden">
+        <div class="max-w-[1680px] mx-auto space-y-12">
+            <!-- Top Row: Tagline + 120px White Back-to-Top Circle -->
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-8">
+                <p class="font-display font-light text-[#FFFFFF] leading-[1.08] tracking-[-0.02em]"
+                   style="font-size: clamp(2rem, 5vw, 5.5rem);">
+                    data meets automation.
+                </p>
+                <button type="button" aria-label="Back to top"
+                        class="js-back-to-top magnetic-btn shrink-0 w-[96px] h-[96px] md:w-[120px] md:h-[120px] rounded-full bg-[#FFFFFF] flex items-center justify-center hover:scale-105 transition">
+                    <svg class="w-9 h-9 md:w-11 md:h-11" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="12" y1="19" x2="12" y2="5"></line>
+                        <polyline points="5 12 12 5 19 12"></polyline>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Giant Display Wordmark -->
+            <div class="pt-4 select-none">
+                <div class="font-display font-medium text-[#FFFFFF] leading-none tracking-[4px]"
+                     style="font-size: clamp(4.5rem, 16vw, 17rem);">
+                    Emmanuel.
+                </div>
+            </div>
+        </div>
     </footer>
 
     <!-- ========================================================================= -->
-    <!-- LIGHTBOX MODAL (FULLSCREEN HD ZOOM) -->
+    <!-- PERSISTENT FLOATING BOTTOM DOCK (HOME ACTIVE) -->
     <!-- ========================================================================= -->
-    <div id="lightbox-modal"
-         class="fixed inset-0 z-50 bg-slate-950/90 backdrop-blur-md hidden items-center justify-center p-4 md:p-8"
-         onclick="closeLightboxOnBackdrop(event)">
-        <div class="relative max-w-6xl w-full max-h-[95vh] flex flex-col items-center">
-            <!-- Close Button -->
-            <button onclick="closeLightbox()"
-                    class="absolute -top-12 right-0 md:-right-4 text-slate-400 hover:text-white bg-slate-900/80 border border-slate-700 rounded-full w-10 h-10 flex items-center justify-center transition">
-                <i class="fas fa-times text-lg"></i>
-            </button>
+    <nav aria-label="Primary dock navigation"
+         class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 bg-[#171717]/95 backdrop-blur-md border border-[#262626] rounded-[18px] px-3 sm:px-4 py-2.5 flex items-center gap-2 sm:gap-2.5 shadow-2xl">
+        <!-- 1. Home (ACTIVE) -->
+        <a href="index.html" aria-label="Home" title="Home" aria-current="page"
+           class="w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-[#D4D4D4] text-[#000000] flex items-center justify-center transition">
+            <i class="fas fa-home text-sm sm:text-base"></i>
+        </a>
+        <!-- 2. Projects -->
+        <a href="projects.html" aria-label="Projects" title="Projects"
+           class="w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-[#262626] text-[#D4D4D4] hover:bg-[#333333] hover:text-white flex items-center justify-center transition">
+            <i class="fas fa-briefcase text-sm sm:text-base"></i>
+        </a>
+        <!-- 3. Skills -->
+        <a href="skills.html" aria-label="Skills" title="Skills"
+           class="w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-[#262626] text-[#D4D4D4] hover:bg-[#333333] hover:text-white flex items-center justify-center transition">
+            <i class="fas fa-layer-group text-sm sm:text-base"></i>
+        </a>
+        <!-- 4. Profile Avatar (Opens About & Impact Modal) -->
+        <button type="button" data-open-about aria-label="About & Quantified Impact" title="About & Quantified Impact"
+                class="w-10 h-10 sm:w-11 sm:h-11 rounded-full overflow-hidden border border-[#262626] bg-[#262626] hover:border-[#D4D4D4] transition flex items-center justify-center">
+            <img src="assets/profile.png" alt="Emmanuel"
+                 class="w-full h-full object-cover object-top grayscale contrast-110"
+                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <span class="hidden w-full h-full items-center justify-center font-display font-medium text-xs text-white">ER</span>
+        </button>
+        <!-- 5. GitHub -->
+        <a href="https://github.com/rodriguezmendozaemmanuel5" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"
+           class="w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-[#262626] text-[#D4D4D4] hover:bg-[#333333] hover:text-white flex items-center justify-center transition">
+            <i class="fab fa-github text-base sm:text-lg"></i>
+        </a>
+        <!-- 6. LinkedIn -->
+        <a href="https://www.linkedin.com/in/emmanuel-rodríguez-mendoza-aa638a220" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"
+           class="w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-[#262626] text-[#D4D4D4] hover:bg-[#333333] hover:text-white flex items-center justify-center transition">
+            <i class="fab fa-linkedin-in text-sm sm:text-base"></i>
+        </a>
+        <!-- 7. Contact -->
+        <a href="#contact" aria-label="Contact" title="Contact"
+           class="w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-[#262626] text-[#D4D4D4] hover:bg-[#333333] hover:text-white flex items-center justify-center transition">
+            <i class="fas fa-paper-plane text-sm sm:text-base"></i>
+        </a>
+    </nav>
 
-            <!-- High Definition Image -->
-            <div class="w-full overflow-auto rounded-xl border border-slate-800 bg-slate-900/80 shadow-2xl flex items-center justify-center p-2">
-                <img id="lightbox-img" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'/%3E" alt="Enlarged view" class="max-h-[80vh] w-auto object-contain rounded-lg">
-            </div>
-
-            <!-- Explanatory Caption -->
-            <div id="lightbox-caption" class="mt-3 text-center text-xs md:text-sm text-slate-300 font-mono max-w-3xl px-4 py-2 rounded-lg bg-slate-900/90 border border-slate-800">
-            </div>
-        </div>
-    </div>
-
-    <!-- VANILLA JAVASCRIPT: TAB SWITCHING & LIGHTBOX CONTROLS -->
-    <script>
-        // Tab controls for Workforce Dynamic Lens
-        function switchTabWdl(tabId, btn) {
-            document.querySelectorAll('.tab-pane-wdl').forEach(el => el.classList.add('hidden'));
-            document.getElementById(tabId).classList.remove('hidden');
-
-            document.querySelectorAll('#tabs-wdl .tab-btn').forEach(b => b.classList.remove('active'));
-            btn.classList.add('active');
-        }
-
-        // Tab controls for IPS System
-        function switchTabIps(tabId, btn) {
-            document.querySelectorAll('.tab-pane-ips').forEach(el => el.classList.add('hidden'));
-            document.getElementById(tabId).classList.remove('hidden');
-
-            document.querySelectorAll('#tabs-ips .tab-btn-alt').forEach(b => b.classList.remove('active'));
-            btn.classList.add('active');
-        }
-
-        // Tab controls for SuperHUB Enterprise
-        function switchTabSuperhub(tabId, btn) {
-            document.querySelectorAll('.tab-pane-sh').forEach(el => el.classList.add('hidden'));
-            document.getElementById(tabId).classList.remove('hidden');
-
-            document.querySelectorAll('#tabs-sh .tab-btn').forEach(b => b.classList.remove('active'));
-            btn.classList.add('active');
-        }
-
-        // Lightbox Modal Controls
-        const lightbox = document.getElementById('lightbox-modal');
-        const lightboxImg = document.getElementById('lightbox-img');
-        const lightboxCaption = document.getElementById('lightbox-caption');
-
-        function openLightbox(imgSrc, captionText) {
-            lightboxImg.src = imgSrc;
-            lightboxCaption.textContent = captionText;
-            lightbox.classList.remove('hidden');
-            lightbox.classList.add('flex');
-            document.body.style.overflow = 'hidden';
-        }
-
-        function closeLightbox() {
-            lightbox.classList.add('hidden');
-            lightbox.classList.remove('flex');
-            lightboxImg.src = '';
-            lightboxCaption.textContent = '';
-            document.body.style.overflow = 'auto';
-        }
-
-        function closeLightboxOnBackdrop(e) {
-            if (e.target === lightbox) {
-                closeLightbox();
-            }
-        }
-
-        // Close on Escape key
-        document.addEventListener('keydown', function (e) {
-            if (e.key === 'Escape' && !lightbox.classList.contains('hidden')) {
-                closeLightbox();
-            }
-        });
-    </script>
+    <script src="js/main.js"></script>
 </body>
 
 </html>

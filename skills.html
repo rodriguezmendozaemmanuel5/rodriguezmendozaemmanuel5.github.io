@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skills &amp; Tech Stack | Emmanuel Rodríguez</title>
+    <meta name="description"
+        content="Technical competencies of Emmanuel Rodríguez Mendoza across Data Analytics, Power BI, SQL/PostgreSQL, Python RPA, Computer Vision/OCR, and Workforce Financial Modeling.">
+    <meta name="author" content="Emmanuel Rodríguez Mendoza">
+
+    <!-- Google Fonts: Inter, DM Sans, IBM Plex Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Devicon & FontAwesome 6 -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['"DM Sans"', 'sans-serif'],
+                        mono: ['"IBM Plex Mono"', 'monospace'],
+                    },
+                    colors: {
+                        electric: '#455CE9',
+                        bento: '#1E1E1E',
+                        well: '#141414',
+                        dock: '#171717',
+                        dockpill: '#262626',
+                        dockactive: '#D4D4D4',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        :root {
+            --bg-black: #000000;
+            --bg-white: #FFFFFF;
+            --surface-bento-card: #1E1E1E;
+            --surface-icon-well: #141414;
+            --surface-dock: #171717;
+            --surface-dock-pill: #262626;
+            --surface-dock-active: #D4D4D4;
+            --accent-electric-blue: #455CE9;
+            --text-white: #FFFFFF;
+            --text-black: #000000;
+            --text-bento-desc: #AAAAAA;
+            --text-label-gray: #7E7E7E;
+            --icon-dark-stroke: #1D1D1D;
+        }
+
+        html,
+        body {
+            overflow-x: hidden;
+            background-color: var(--bg-black);
+            color: var(--text-white);
+        }
+
+        .magnetic-btn {
+            transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.25s ease;
+            will-change: transform;
+        }
+
+        .icon-well {
+            transition: transform 0.25s ease, border-color 0.25s ease;
+        }
+
+        .icon-well:hover {
+            transform: translateY(-2px);
+            border-color: rgba(255, 255, 255, 0.18);
+        }
+    </style>
+</head>
+
+<body class="bg-[#000000] text-[#FFFFFF] font-sans antialiased selection:bg-[#455CE9] selection:text-white">
+
+    <!-- ========================================================================= -->
+    <!-- 1. DARK HEADER & CENTERED DISPLAY HEADLINE (#000000) -->
+    <!-- ========================================================================= -->
+    <header class="bg-[#000000] pt-12 pb-20 md:pb-24 px-6 md:px-16">
+        <!-- Top Bar -->
+        <div class="w-full max-w-[1680px] mx-auto flex flex-col md:flex-row md:items-start justify-between gap-6 text-[#FFFFFF]">
+            <a href="index.html" class="font-sans font-medium text-[20px] tracking-tight hover:opacity-80 transition shrink-0">
+                © Code by Emmanuel
+            </a>
+            <p class="font-sans font-light text-[17px] md:text-[20px] leading-[1.45] max-w-[560px] md:text-right text-[#FFFFFF]/90">
+                People &amp; Data Analytics Specialist and Python Automation Developer, dedicated to turning SQL, Power BI, and RPA pipelines into measurable P&amp;L impact.
+            </p>
+        </div>
+
+        <!-- Centered Display Headline -->
+        <div class="py-20 md:py-32 text-center">
+            <h1 class="font-display font-normal text-[#FFFFFF] max-w-[1100px] mx-auto leading-[1.05] tracking-[-0.03em]"
+                style="font-size: clamp(3.25rem, 7.5vw, 8.5rem);">
+                Skills that fuel my passion
+            </h1>
+        </div>
+    </header>
+
+    <!-- ========================================================================= -->
+    <!-- 2. ASYMMETRIC 3-COLUMN BENTO GRID (#000000 -> #1E1E1E CARDS -> #141414 WELLS) -->
+    <!-- ========================================================================= -->
+    <main class="bg-[#000000] px-6 md:px-16 lg:px-24 pb-24">
+        <div class="max-w-[1760px] mx-auto grid grid-cols-1 lg:grid-cols-3 gap-5 items-start">
+
+            <!-- =============================================================== -->
+            <!-- COLUMN 1 -->
+            <!-- =============================================================== -->
+            <div class="flex flex-col gap-5">
+
+                <!-- Card 1.1: Data Analytics & BI (3x2 grid of 6 circular #141414 icon wells) -->
+                <article class="bg-[#1E1E1E] rounded-[32px] p-8 md:p-10 flex flex-col gap-7">
+                    <div class="grid grid-cols-3 gap-4 place-items-center">
+                        <!-- Power BI -->
+                        <div class="icon-well w-20 h-20 md:w-24 md:h-24 rounded-full bg-[#141414] border border-white/5 flex items-center justify-center" title="Power BI">
+                            <svg class="w-10 h-10" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect x="5" y="16" width="5" height="11" rx="1.5" fill="#F2C811"/>
+                                <rect x="13.5" y="10" width="5" height="17" rx="1.5" fill="#E8B90C"/>
+                                <rect x="22" y="5" width="5" height="22" rx="1.5" fill="#D4A300"/>
+                            </svg>
+                        </div>
+                        <!-- DAX -->
+                        <div class="icon-well w-20 h-20 md:w-24 md:h-24 rounded-full bg-[#141414] border border-white/5 flex items-center justify-center" title="Advanced DAX">
+                            <span class="font-mono font-medium text-lg text-[#F2C811]">DAX</span>
+                        </div>
+                        <!-- Kimball Star Schema -->
+                        <div class="icon-well w-20 h-20 md:w-24 md:h-24 rounded-full bg-[#141414] border border-white/5 flex items-center justify-center" title="Kimball Star Schema">
+                            <svg class="w-10 h-10 text-[#38BDF8]" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8">
+                                <circle cx="16" cy="16" r="4.5" fill="#38BDF8" fill-opacity="0.2"/>
+                                <circle cx="7" cy="8" r="2.5"/>
+                                <circle cx="25" cy="8" r="2.5"/>
+                                <circle cx="7" cy="24" r="2.5"/>
+                                <circle cx="25" cy="24" r="2.5"/>
+                                <line x1="12.5" y1="13" x2="9" y2="10"/>
+                                <line x1="19.5" y1="13" x2="23" y2="10"/>
+                                <line x1="12.5" y1="19" x2="9" y2="22"/>
+                                <line x1="19.5" y1="19" x2="23" y2="22"/>
+                            </svg>
+                        </div>
+                        <!-- Excel -->
+                        <div class="icon-well w-20 h-20 md:w-24 md:h-24 rounded-full bg-[#141414] border border-white/5 flex items-center justify-center" title="Microsoft Excel">
+                            <i class="fas fa-file-excel text-3xl text-[#21A366]"></i>
+                        </div>
+                        <!-- Power Query -->
+                        <div class="icon-well w-20 h-20 md:w-24 md:h-24 rounded-full bg-[#141414] border border-white/5 flex items-center justify-center" title="Power Query (M)">
+                            <span class="font-mono font-medium text-base text-[#10B981]">PQ·M</span>
+                        </div>
+                        <!-- Analytics Charts -->
+                        <div class="icon-well w-20 h-20 md:w-24 md:h-24 rounded-full bg-[#141414] border border-white/5 flex items-center justify-center" title="Executive BI Analytics">
+                            <i class="fas fa-chart-line text-3xl text-[#60A5FA]"></i>
+                        </div>
+                    </div>
+                    <div class="space-y-2.5">
+                        <h2 class="font-display font-medium text-[26px] md:text-[28px] text-[#FFFFFF] leading-tight">
+                            Data Analytics &amp; BI
+                        </h2>
+                        <p class="font-display font-light text-[18px] md:text-[20px] text-[#AAAAAA] leading-[1.5]">
+                            Prescriptive Power BI dashboards, advanced DAX modeling, What-If simulations, and Kimball Star Schemas engineered for executive P&amp;L visibility.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Card 1.2: Python & Backend Engineering (Row of 4 circular #141414 icon wells) -->
+                <article class="bg-[#1E1E1E] rounded-[32px] p-8 md:p-10 flex flex-col gap-7">
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 place-items-center">
+                        <div class="icon-well w-20 h-20 rounded-full bg-[#141414] border border-white/5 flex items-center justify-center" title="Python 3.x">
+                            <i class="devicon-python-plain colored text-4xl"></i>
+                        </div>
+                        <div class="icon-well w-20 h-20 rounded-full bg-[#141414] border border-white/5 flex items-center justify-center" title="FastAPI">
+                            <i class="devicon-fastapi-plain colored text-4xl"></i>
+                        </div>
+                        <div class="icon-well w-20 h-20 rounded-full bg-[#141414] border border-white/5 flex items-center justify-center" title="Pandas">
+                            <i class="devicon-pandas-plain text-4xl text-white"></i>
+                        </div>
+                        <div class="icon-well w-20 h-20 rounded-full bg-[#141414] border border-white/5 flex items-center justify-center" title="REST APIs">
+                            <span class="font-mono text-sm font-medium text-[#818CF8]">API</span>
+                        </div>
+                    </div>
+                    <div class="space-y-2.5">
+                        <h2 class="font-display font-medium text-[26px] md:text-[28px] text-[#FFFFFF] leading-tight">
+                            Python &amp; Backend Engineering
+                        </h2>
+                        <p class="font-display font-light text-[18px] md:text-[20px] text-[#AAAAAA] leading-[1.5]">
+                            Modular Python services, FastAPI endpoints, Pandas ETL transformations, and resilient REST integrations for automated data workflows.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Card 1.3: Core Data & Engineering Concepts (Wrapped #141414 pills) -->
+                <article class="bg-[#1E1E1E] rounded-[32px] p-8 md:p-10 flex flex-col gap-7">
+                    <div class="flex flex-wrap gap-3">
+                        <span class="h-[50px] px-6 rounded-full bg-[#141414] text-[#FFFFFF] font-display font-light text-[17px] md:text-[18px] inline-flex items-center">Dimensional Modeling</span>
+                        <span class="h-[50px] px-6 rounded-full bg-[#141414] text-[#FFFFFF] font-display font-light text-[17px] md:text-[18px] inline-flex items-center">SCD Type 2</span>
+                        <span class="h-[50px] px-6 rounded-full bg-[#141414] text-[#FFFFFF] font-display font-light text-[17px] md:text-[18px] inline-flex items-center">ETL Architecture</span>
+                        <span class="h-[50px] px-6 rounded-full bg-[#141414] text-[#FFFFFF] font-display font-light text-[17px] md:text-[18px] inline-flex items-center">OOP</span>
+                        <span class="h-[50px] px-6 rounded-full bg-[#141414] text-[#FFFFFF] font-display font-light text-[17px] md:text-[18px] inline-flex items-center">Data Quality</span>
+                        <span class="h-[50px] px-6 rounded-full bg-[#141414] text-[#FFFFFF] font-display font-light text-[17px] md:text-[18px] inline-flex items-center">System Design</span>
+                    </div>
+                    <div class="space-y-2.5">
+                        <h2 class="font-display font-medium text-[26px] md:text-[28px] text-[#FFFFFF] leading-tight">
+                            Core Data &amp; Engineering Concepts
+                        </h2>
+                        <p class="font-display font-light text-[18px] md:text-[20px] text-[#AAAAAA] leading-[1.5]">
+                            Strong relational fundamentals ensuring historical auditability, clean schema normalization, and maintainable analytical systems.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Card 1.4: Leadership & Strategic Domain (Wrapped #141414 pills) -->
+                <article class="bg-[#1E1E1E] rounded-[32px] p-8 md:p-10 flex flex-col gap-7">
+                    <div class="flex flex-wrap gap-3">
+                        <span class="h-[50px] px-6 rounded-full bg-[#141414] text-[#FFFFFF] font-display font-light text-[17px] md:text-[18px] inline-flex items-center">P&amp;L Financial Impact</span>
+                        <span class="h-[50px] px-6 rounded-full bg-[#141414] text-[#FFFFFF] font-display font-light text-[17px] md:text-[18px] inline-flex items-center">People Analytics</span>
+                        <span class="h-[50px] px-6 rounded-full bg-[#141414] text-[#FFFFFF] font-display font-light text-[17px] md:text-[18px] inline-flex items-center">Executive Storytelling</span>
+                        <span class="h-[50px] px-6 rounded-full bg-[#141414] text-[#FFFFFF] font-display font-light text-[17px] md:text-[18px] inline-flex items-center">Cross-Functional Leadership</span>
+                    </div>
+                    <div class="space-y-2.5">
+                        <h2 class="font-display font-medium text-[26px] md:text-[28px] text-[#FFFFFF] leading-tight">
+                            Leadership &amp; Strategic Domain
+                        </h2>
+                        <p class="font-display font-light text-[18px] md:text-[20px] text-[#AAAAAA] leading-[1.5]">
+                            Translating technical outputs into boardroom decisions grounded in HR Management, organizational psychology, and measurable ROI.
+                        </p>
+                    </div>
+                </article>
+
+            </div>
+
+            <!-- =============================================================== -->
+            <!-- COLUMN 2 -->
+            <!-- =============================================================== -->
+            <div class="flex flex-col gap-5">
+
+                <!-- Card 2.1: RPA & Document Automation (3+2 staggered circular #141414 icon wells) -->
+                <article class="bg-[#1E1E1E] rounded-[32px] p-8 md:p-10 flex flex-col gap-7">
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-center gap-4">
+                            <div class="icon-well w-20 h-20 md:w-24 md:h-24 rounded-full bg-[#141414] border border-white/5 flex items-center justify-center" title="Playwright / Selenium RPA">
+                                <i class="devicon-playwright-plain colored text-4xl"></i>
+                            </div>
+                            <div class="icon-well w-20 h-20 md:w-24 md:h-24 rounded-full bg-[#141414] border border-white/5 flex items-center justify-center" title="OpenPyXL">
+                                <i class="fas fa-table text-3xl text-[#34D399]"></i>
+                            </div>
+                            <div class="icon-well w-20 h-20 md:w-24 md:h-24 rounded-full bg-[#141414] border border-white/5 flex items-center justify-center" title="python-docx">
+                                <i class="fas fa-file-word text-3xl text-[#3B82F6]"></i>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-center gap-4">
+                            <div class="icon-well w-20 h-20 md:w-24 md:h-24 rounded-full bg-[#141414] border border-white/5 flex items-center justify-center" title="SMTP HTML Mail Automation">
+                                <i class="fas fa-envelope-open-text text-3xl text-[#A78BFA]"></i>
+                            </div>
+                            <div class="icon-well w-20 h-20 md:w-24 md:h-24 rounded-full bg-[#141414] border border-white/5 flex items-center justify-center" title="Task Schedulers & Cron">
+                                <i class="fas fa-clock text-3xl text-[#F59E0B]"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="space-y-2.5">
+                        <h2 class="font-display font-medium text-[26px] md:text-[28px] text-[#FFFFFF] leading-tight">
+                            RPA &amp; Document Automation
+                        </h2>
+                        <p class="font-display font-light text-[18px] md:text-[20px] text-[#AAAAAA] leading-[1.5]">
+                            Unattended web/desktop bots, programmatic Word (.docx) audit minutes, spreadsheet validation, and automated SMTP executive alerts.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Card 2.2: Computer Vision & OCR (Row of 3 circular #141414 icon wells) -->
+                <article class="bg-[#1E1E1E] rounded-[32px] p-8 md:p-10 flex flex-col gap-7">
+                    <div class="flex items-center justify-center gap-4">
+                        <div class="icon-well w-20 h-20 md:w-24 md:h-24 rounded-full bg-[#141414] border border-white/5 flex items-center justify-center" title="OpenCV">
+                            <i class="devicon-opencv-plain colored text-4xl"></i>
+                        </div>
+                        <div class="icon-well w-20 h-20 md:w-24 md:h-24 rounded-full bg-[#141414] border border-white/5 flex items-center justify-center" title="Tesseract OCR">
+                            <span class="font-mono font-medium text-base text-[#38BDF8]">OCR</span>
+                        </div>
+                        <div class="icon-well w-20 h-20 md:w-24 md:h-24 rounded-full bg-[#141414] border border-white/5 flex items-center justify-center" title="PyMuPDF">
+                            <i class="fas fa-file-pdf text-3xl text-[#EF4444]"></i>
+                        </div>
+                    </div>
+                    <div class="space-y-2.5">
+                        <h2 class="font-display font-medium text-[26px] md:text-[28px] text-[#FFFFFF] leading-tight">
+                            Computer Vision &amp; OCR
+                        </h2>
+                        <p class="font-display font-light text-[18px] md:text-[20px] text-[#AAAAAA] leading-[1.5]">
+                            Image preprocessing with OpenCV, high-accuracy text extraction via Tesseract OCR, and PDF parsing pipelines with PyMuPDF.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Card 2.3: Cloud, Containers & Deployment (3+2 staggered circular #141414 icon wells) -->
+                <article class="bg-[#1E1E1E] rounded-[32px] p-8 md:p-10 flex flex-col gap-7">
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-center gap-4">
+                            <div class="icon-well w-20 h-20 md:w-24 md:h-24 rounded-full bg-[#141414] border border-white/5 flex items-center justify-center" title="Docker">
+                                <i class="devicon-docker-plain colored text-4xl"></i>
+                            </div>
+                            <div class="icon-well w-20 h-20 md:w-24 md:h-24 rounded-full bg-[#141414] border border-white/5 flex items-center justify-center" title="Linux">
+                                <i class="devicon-linux-plain text-4xl text-white"></i>
+                            </div>
+                            <div class="icon-well w-20 h-20 md:w-24 md:h-24 rounded-full bg-[#141414] border border-white/5 flex items-center justify-center" title="GitHub Pages & Actions">
+                                <i class="devicon-githubactions-plain colored text-4xl"></i>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-center gap-4">
+                            <div class="icon-well w-20 h-20 md:w-24 md:h-24 rounded-full bg-[#141414] border border-white/5 flex items-center justify-center" title="PostgreSQL Server">
+                                <i class="devicon-postgresql-plain colored text-4xl"></i>
+                            </div>
+                            <div class="icon-well w-20 h-20 md:w-24 md:h-24 rounded-full bg-[#141414] border border-white/5 flex items-center justify-center" title="RabbitMQ">
+                                <i class="devicon-rabbitmq-original colored text-4xl"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="space-y-2.5">
+                        <h2 class="font-display font-medium text-[26px] md:text-[28px] text-[#FFFFFF] leading-tight">
+                            Cloud, Containers &amp; Deployment
+                        </h2>
+                        <p class="font-display font-light text-[18px] md:text-[20px] text-[#AAAAAA] leading-[1.5]">
+                            Containerized environments with Docker, Linux administration, GitHub Pages/Actions delivery, and asynchronous queue orchestration.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Card 2.4: Testing, Security & Auditing (Row of 3 circular #141414 icon wells) -->
+                <article class="bg-[#1E1E1E] rounded-[32px] p-8 md:p-10 flex flex-col gap-7">
+                    <div class="flex items-center justify-center gap-4">
+                        <div class="icon-well w-20 h-20 md:w-24 md:h-24 rounded-full bg-[#141414] border border-white/5 flex items-center justify-center" title="Pytest">
+                            <i class="devicon-pytest-plain colored text-4xl"></i>
+                        </div>
+                        <div class="icon-well w-20 h-20 md:w-24 md:h-24 rounded-full bg-[#141414] border border-white/5 flex items-center justify-center" title="JWT & Bcrypt Security">
+                            <i class="fas fa-shield-halved text-3xl text-[#10B981]"></i>
+                        </div>
+                        <div class="icon-well w-20 h-20 md:w-24 md:h-24 rounded-full bg-[#141414] border border-white/5 flex items-center justify-center" title="Res. 3100 Compliance Engine">
+                            <i class="fas fa-clipboard-check text-3xl text-[#455CE9]"></i>
+                        </div>
+                    </div>
+                    <div class="space-y-2.5">
+                        <h2 class="font-display font-medium text-[26px] md:text-[28px] text-[#FFFFFF] leading-tight">
+                            Testing, Security &amp; Auditing
+                        </h2>
+                        <p class="font-display font-light text-[18px] md:text-[20px] text-[#AAAAAA] leading-[1.5]">
+                            Automated test suites with Pytest, JWT/Bcrypt access controls, and deterministic rule engines for healthcare Resolution 3100 audits.
+                        </p>
+                    </div>
+                </article>
+
+            </div>
+
+            <!-- =============================================================== -->
+            <!-- COLUMN 3 -->
+            <!-- =============================================================== -->
+            <div class="flex flex-col gap-5">
+
+                <!-- Card 3.1: Programming & Query Languages (Row of 4 circular #141414 icon wells) -->
+                <article class="bg-[#1E1E1E] rounded-[32px] p-8 md:p-10 flex flex-col gap-7">
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 place-items-center">
+                        <div class="icon-well w-20 h-20 rounded-full bg-[#141414] border border-white/5 flex items-center justify-center" title="Python">
+                            <i class="devicon-python-plain colored text-4xl"></i>
+                        </div>
+                        <div class="icon-well w-20 h-20 rounded-full bg-[#141414] border border-white/5 flex items-center justify-center" title="SQL">
+                            <span class="font-mono font-medium text-lg text-[#38BDF8]">SQL</span>
+                        </div>
+                        <div class="icon-well w-20 h-20 rounded-full bg-[#141414] border border-white/5 flex items-center justify-center" title="JavaScript ES6+">
+                            <i class="devicon-javascript-plain colored text-4xl"></i>
+                        </div>
+                        <div class="icon-well w-20 h-20 rounded-full bg-[#141414] border border-white/5 flex items-center justify-center" title="HTML5 / CSS3">
+                            <i class="devicon-html5-plain colored text-4xl"></i>
+                        </div>
+                    </div>
+                    <div class="space-y-2.5">
+                        <h2 class="font-display font-medium text-[26px] md:text-[28px] text-[#FFFFFF] leading-tight">
+                            Programming &amp; Query Languages
+                        </h2>
+                        <p class="font-display font-light text-[18px] md:text-[20px] text-[#AAAAAA] leading-[1.5]">
+                            Fluent in Python for automation, advanced SQL for relational analytics, and clean JavaScript/HTML5/CSS3 for interactive web interfaces.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Card 3.2: Database Management (Row of 4 circular #141414 icon wells) -->
+                <article class="bg-[#1E1E1E] rounded-[32px] p-8 md:p-10 flex flex-col gap-7">
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 place-items-center">
+                        <div class="icon-well w-20 h-20 rounded-full bg-[#141414] border border-white/5 flex items-center justify-center" title="PostgreSQL">
+                            <i class="devicon-postgresql-plain colored text-4xl"></i>
+                        </div>
+                        <div class="icon-well w-20 h-20 rounded-full bg-[#141414] border border-white/5 flex items-center justify-center" title="MySQL">
+                            <i class="devicon-mysql-plain colored text-4xl"></i>
+                        </div>
+                        <div class="icon-well w-20 h-20 rounded-full bg-[#141414] border border-white/5 flex items-center justify-center" title="SQLite / Local DWH">
+                            <i class="devicon-sqlite-plain colored text-4xl"></i>
+                        </div>
+                        <div class="icon-well w-20 h-20 rounded-full bg-[#141414] border border-white/5 flex items-center justify-center" title="Redis / Caching">
+                            <i class="devicon-redis-plain colored text-4xl"></i>
+                        </div>
+                    </div>
+                    <div class="space-y-2.5">
+                        <h2 class="font-display font-medium text-[26px] md:text-[28px] text-[#FFFFFF] leading-tight">
+                            Database Management
+                        </h2>
+                        <p class="font-display font-light text-[18px] md:text-[20px] text-[#AAAAAA] leading-[1.5]">
+                            Relational querying, complex joins, views, DDL/DML optimization, and caching patterns across PostgreSQL, MySQL, SQLite, and Redis.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Card 3.3: Split Dual-Card Row (sm:col-span-5 + sm:col-span-7) -->
+                <div class="grid grid-cols-1 sm:grid-cols-12 gap-5">
+                    <!-- Left Narrow Card: Frontend & UI -->
+                    <article class="sm:col-span-5 bg-[#1E1E1E] rounded-[32px] p-7 flex flex-col justify-between gap-6">
+                        <div class="icon-well w-20 h-20 rounded-full bg-[#141414] border border-white/5 flex items-center justify-center" title="Tailwind CSS">
+                            <i class="devicon-tailwindcss-original colored text-4xl"></i>
+                        </div>
+                        <div class="space-y-1.5">
+                            <h2 class="font-display font-medium text-[22px] md:text-[24px] text-[#FFFFFF] leading-tight">
+                                Frontend &amp; UI
+                            </h2>
+                            <p class="font-display font-light text-[16px] text-[#AAAAAA] leading-[1.45]">
+                                Responsive Tailwind CSS systems &amp; clean dashboards.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- Right Wide Card: Version Control & Collaboration -->
+                    <article class="sm:col-span-7 bg-[#1E1E1E] rounded-[32px] p-7 flex flex-col justify-between gap-6">
+                        <div class="flex items-center gap-3">
+                            <div class="icon-well w-20 h-20 rounded-full bg-[#141414] border border-white/5 flex items-center justify-center" title="GitHub">
+                                <i class="devicon-github-original text-4xl text-white"></i>
+                            </div>
+                            <div class="icon-well w-20 h-20 rounded-full bg-[#141414] border border-white/5 flex items-center justify-center" title="Git">
+                                <i class="devicon-git-plain colored text-4xl"></i>
+                            </div>
+                        </div>
+                        <div class="space-y-1.5">
+                            <h2 class="font-display font-medium text-[22px] md:text-[24px] text-[#FFFFFF] leading-tight">
+                                Version Control &amp; Collaboration
+                            </h2>
+                            <p class="font-display font-light text-[16px] text-[#AAAAAA] leading-[1.45]">
+                                Branching workflows, conventional commits, and release tagging.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Card 3.4: Workforce & Financial Modeling (1 circular well + 2 pills on right) -->
+                <article class="bg-[#1E1E1E] rounded-[32px] p-8 md:p-10 flex flex-col gap-7">
+                    <div class="flex flex-wrap items-center gap-4">
+                        <div class="icon-well w-20 h-20 md:w-24 md:h-24 rounded-full bg-[#141414] border border-white/5 flex items-center justify-center shrink-0" title="Workforce Financial Modeling">
+                            <i class="fas fa-scale-balanced text-3xl text-[#455CE9]"></i>
+                        </div>
+                        <div class="flex flex-wrap gap-2.5">
+                            <span class="h-[50px] px-6 rounded-full bg-[#141414] text-[#FFFFFF] font-display font-light text-[17px] md:text-[18px] inline-flex items-center">Bradford Factor</span>
+                            <span class="h-[50px] px-6 rounded-full bg-[#141414] text-[#FFFFFF] font-display font-light text-[17px] md:text-[18px] inline-flex items-center">Compa-Ratio</span>
+                        </div>
+                    </div>
+                    <div class="space-y-2.5">
+                        <h2 class="font-display font-medium text-[26px] md:text-[28px] text-[#FFFFFF] leading-tight">
+                            Workforce &amp; Financial Modeling
+                        </h2>
+                        <p class="font-display font-light text-[18px] md:text-[20px] text-[#AAAAAA] leading-[1.5]">
+                            Quantifying turnover costs, absenteeism spell risk, compensation parity, and SLA breach exposure directly against corporate P&amp;L.
+                        </p>
+                    </div>
+                </article>
+
+            </div>
+
+        </div>
+    </main>
+
+    <!-- ========================================================================= -->
+    <!-- 3. INVERTED DARK CONTACT SECTION (#000000 + #FFFFFF + #455CE9 MAGNETIC CTA) -->
+    <!-- ========================================================================= -->
+    <section id="contact" class="bg-[#000000] text-[#FFFFFF] px-6 md:px-16 lg:px-32 py-20 relative">
+        <div class="max-w-[1680px] mx-auto">
+            <p class="font-mono text-[18px] md:text-[20px] text-[#FFFFFF] mb-6">
+                That's all for now.
+            </p>
+            <h2 class="font-sans font-normal text-[#FFFFFF] leading-[1.08] tracking-[-0.03em]"
+                style="font-size: clamp(2.5rem, 5vw, 4.8rem);">
+                Got a project in mind?<br>Let’s talk
+            </h2>
+
+            <!-- Horizontal Rule (#FFFFFF) + Overlapping #455CE9 Magnetic Circle CTA -->
+            <div class="relative border-t border-[#FFFFFF] my-20 md:my-24">
+                <a href="mailto:rodriguezmendozaemmanuel5@gmail.com"
+                   class="magnetic-btn absolute right-4 md:right-20 top-0 -translate-y-1/2 w-[180px] h-[180px] md:w-[240px] md:h-[240px] rounded-full bg-[#455CE9] hover:bg-[#364bd4] text-[#FFFFFF] flex items-center justify-center font-display font-medium text-[20px] md:text-[24px] shadow-2xl">
+                    Get in touch
+                </a>
+            </div>
+
+            <!-- Contact Metadata -->
+            <div class="pt-12 md:pt-4 flex flex-col sm:flex-row sm:items-center gap-8 sm:gap-16">
+                <div class="space-y-1">
+                    <div class="font-sans text-[15px] text-[#7E7E7E]">Email:</div>
+                    <a href="mailto:rodriguezmendozaemmanuel5@gmail.com"
+                       class="font-sans text-[18px] md:text-[20px] text-[#FFFFFF] hover:text-[#455CE9] transition break-all">
+                        rodriguezmendozaemmanuel5@gmail.com
+                    </a>
+                </div>
+                <div class="space-y-1">
+                    <div class="font-sans text-[15px] text-[#7E7E7E]">Location:</div>
+                    <div class="font-sans text-[18px] md:text-[20px] text-[#FFFFFF]">
+                        Colombia • Remote &amp; Relocation Ready
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================================================= -->
+    <!-- 4. INVERTED LIGHT SIGNATURE FOOTER (#FFFFFF + #000000) -->
+    <!-- ========================================================================= -->
+    <footer class="bg-[#FFFFFF] text-[#000000] px-6 md:px-16 pt-16 pb-32 relative overflow-hidden">
+        <div class="max-w-[1680px] mx-auto space-y-12">
+            <!-- Top Row: Tagline + 120px Black Back-to-Top Circle -->
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-8">
+                <p class="font-display font-light text-[#000000] leading-[1.08] tracking-[-0.02em]"
+                   style="font-size: clamp(2rem, 5vw, 5.5rem);">
+                    data meets automation.
+                </p>
+                <button type="button" aria-label="Back to top"
+                        class="js-back-to-top magnetic-btn shrink-0 w-[96px] h-[96px] md:w-[120px] md:h-[120px] rounded-full bg-[#000000] flex items-center justify-center hover:scale-105 transition">
+                    <svg class="w-9 h-9 md:w-11 md:h-11" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="12" y1="19" x2="12" y2="5"></line>
+                        <polyline points="5 12 12 5 19 12"></polyline>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Giant Display Wordmark -->
+            <div class="pt-4 select-none">
+                <div class="font-display font-medium text-[#000000] leading-none tracking-[4px]"
+                     style="font-size: clamp(4.5rem, 16vw, 17rem);">
+                    Emmanuel.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========================================================================= -->
+    <!-- PERSISTENT FLOATING BOTTOM DOCK (SKILLS ACTIVE) -->
+    <!-- ========================================================================= -->
+    <nav aria-label="Primary dock navigation"
+         class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 bg-[#171717]/95 backdrop-blur-md border border-[#262626] rounded-[18px] px-3 sm:px-4 py-2.5 flex items-center gap-2 sm:gap-2.5 shadow-2xl">
+        <!-- 1. Home -->
+        <a href="index.html" aria-label="Home" title="Home"
+           class="w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-[#262626] text-[#D4D4D4] hover:bg-[#333333] hover:text-white flex items-center justify-center transition">
+            <i class="fas fa-home text-sm sm:text-base"></i>
+        </a>
+        <!-- 2. Projects -->
+        <a href="projects.html" aria-label="Projects" title="Projects"
+           class="w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-[#262626] text-[#D4D4D4] hover:bg-[#333333] hover:text-white flex items-center justify-center transition">
+            <i class="fas fa-briefcase text-sm sm:text-base"></i>
+        </a>
+        <!-- 3. Skills (ACTIVE) -->
+        <a href="skills.html" aria-label="Skills" title="Skills" aria-current="page"
+           class="w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-[#D4D4D4] text-[#000000] flex items-center justify-center transition">
+            <i class="fas fa-layer-group text-sm sm:text-base"></i>
+        </a>
+        <!-- 4. Profile Avatar (Opens About & Impact Modal) -->
+        <button type="button" data-open-about aria-label="About & Quantified Impact" title="About & Quantified Impact"
+                class="w-10 h-10 sm:w-11 sm:h-11 rounded-full overflow-hidden border border-[#262626] bg-[#262626] hover:border-[#D4D4D4] transition flex items-center justify-center">
+            <img src="assets/profile.png" alt="Emmanuel"
+                 class="w-full h-full object-cover object-top grayscale contrast-110"
+                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <span class="hidden w-full h-full items-center justify-center font-display font-medium text-xs text-white">ER</span>
+        </button>
+        <!-- 5. GitHub -->
+        <a href="https://github.com/rodriguezmendozaemmanuel5" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"
+           class="w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-[#262626] text-[#D4D4D4] hover:bg-[#333333] hover:text-white flex items-center justify-center transition">
+            <i class="fab fa-github text-base sm:text-lg"></i>
+        </a>
+        <!-- 6. LinkedIn -->
+        <a href="https://www.linkedin.com/in/emmanuel-rodríguez-mendoza-aa638a220" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"
+           class="w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-[#262626] text-[#D4D4D4] hover:bg-[#333333] hover:text-white flex items-center justify-center transition">
+            <i class="fab fa-linkedin-in text-sm sm:text-base"></i>
+        </a>
+        <!-- 7. Contact -->
+        <a href="#contact" aria-label="Contact" title="Contact"
+           class="w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-[#262626] text-[#D4D4D4] hover:bg-[#333333] hover:text-white flex items-center justify-center transition">
+            <i class="fas fa-paper-plane text-sm sm:text-base"></i>
+        </a>
+    </nav>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
