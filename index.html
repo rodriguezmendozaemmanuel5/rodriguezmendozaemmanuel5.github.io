@@ -143,7 +143,8 @@
     <!-- ========================================================================= -->
     <div id="home">
         <!-- HERO -->
-        <header class="relative min-h-[92vh] bg-[#999D9E] overflow-hidden flex flex-col justify-between">
+        <header class="relative min-h-screen bg-[#999D9E] overflow-hidden flex flex-col justify-between"
+                style="background: radial-gradient(circle at 50% 42%, #ACB0B1 0%, #999D9E 52%, #878B8C 100%);">
             <!-- Top Editorial Bar -->
             <div class="relative z-20 w-full max-w-[1680px] mx-auto px-6 md:px-16 pt-9 flex flex-col md:flex-row md:items-start justify-between gap-6 text-[#FFFFFF]">
                 <a href="#home" class="font-sans font-medium text-[20px] tracking-tight hover:opacity-80 transition shrink-0">
@@ -154,10 +155,10 @@
                 </p>
             </div>
 
-            <!-- Centered Seamless Grayscale Studio Portrait (Transparent Cutout over #999D9E) -->
+            <!-- Centered Seamless Grayscale Studio Portrait (Studio-graded RGBA Cutout over radial #999D9E) -->
             <div class="pointer-events-none absolute inset-0 z-10 flex items-end justify-center">
                 <img src="assets/profile_hero.png" alt="Emmanuel Rodríguez Mendoza portrait"
-                     class="h-[74vh] md:h-[85vh] w-auto max-w-none object-contain object-bottom contrast-105 select-none"
+                     class="h-[78vh] md:h-[88vh] w-auto max-w-none object-contain object-bottom select-none"
                      onerror="this.style.display='none'; document.getElementById('hero-monogram-fallback').classList.remove('hidden'); document.getElementById('hero-monogram-fallback').classList.add('flex');">
                 <div id="hero-monogram-fallback"
                      class="hidden mb-36 md:mb-44 w-56 h-56 md:w-72 md:h-72 rounded-full border-2 border-[#C6C6C6]/60 bg-[#888C8D]/60 backdrop-blur-sm items-center justify-center flex-col select-none">
@@ -177,15 +178,15 @@
             </a>
 
             <!-- Oversized Infinite Horizontal Marquee (Lower Third) -->
-            <div class="pointer-events-none relative z-20 w-full pb-10 md:pb-12 pt-36 md:pt-48 overflow-hidden select-none">
+            <div class="pointer-events-none relative z-20 w-full pb-12 md:pb-16 pt-36 md:pt-48 overflow-hidden select-none">
                 <div class="marquee-track">
                     <span class="font-sans font-medium text-[#FFFFFF] whitespace-nowrap leading-none tracking-[-0.03em] pr-12"
                           style="font-size: clamp(5rem, 15.6vw, 18.75rem);">
-                        People Analytics &amp; Python Developer —
+                        People Analytics &amp; Software Developer —
                     </span>
                     <span class="font-sans font-medium text-[#FFFFFF] whitespace-nowrap leading-none tracking-[-0.03em] pr-12"
                           style="font-size: clamp(5rem, 15.6vw, 18.75rem);" aria-hidden="true">
-                        People Analytics &amp; Python Developer —
+                        People Analytics &amp; Software Developer —
                     </span>
                 </div>
             </div>
