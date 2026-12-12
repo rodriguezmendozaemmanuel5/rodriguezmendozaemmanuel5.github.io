@@ -57,6 +57,6 @@ Core competencies and hands-on focus:
 
 ## 📬 Contact
 
-* **Email:** [rodriguezmendozaemmanuel5@gmail.com](mailto:rodriguezmendozaemmanuel5@gmail.com)
+* **Email:** [mendozarm2308@gmail.com](mailto:mendozarm2308@gmail.com)
 * **LinkedIn:** [emmanuel-rodríguez-mendoza](https://www.linkedin.com/in/emmanuel-rodríguez-mendoza-aa638a220)
 * **GitHub:** [@rodriguezmendozaemmanuel5](https://github.com/rodriguezmendozaemmanuel5)

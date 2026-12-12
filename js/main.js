@@ -360,8 +360,8 @@
                             Colombia • Remote & Relocation Ready
                         </div>
                         <div class="flex flex-wrap items-center gap-3">
-                            <a href="mailto:rodriguezmendozaemmanuel5@gmail.com"
-                               class="px-5 py-2.5 rounded-full bg-[#455CE9] hover:bg-[#364bd4] text-white text-sm font-['DM_Sans'] font-medium transition">
+                            <a href="mailto:mendozarm2308@gmail.com?subject=Portfolio%20Inquiry%20%E2%80%94%20Emmanuel%20Rodr%C3%ADguez"
+                               class="js-email-trigger px-5 py-2.5 rounded-full bg-[#455CE9] hover:bg-[#364bd4] text-white text-sm font-['DM_Sans'] font-medium transition">
                                 Email Me
                             </a>
                             <a href="https://www.linkedin.com/in/emmanuel-rodríguez-mendoza-aa638a220" target="_blank" rel="noopener noreferrer"
@@ -633,5 +633,137 @@
 
         initMagneticButtons();
         initProjectFilters();
+        initDockScrollSpy();
+        initScrollReveal();
+        initEmailTriggerToast();
     });
+
+    // =========================================================================
+    // 8. SINGLE-PAGE DOCK SCROLL-SPY (#home -> #projects -> #skills -> #contact)
+    // =========================================================================
+    function initDockScrollSpy() {
+        const dockLinks = Array.from(document.querySelectorAll('[data-dock-section]'));
+        if (!dockLinks.length) return;
+
+        const sections = dockLinks
+            .map(link => document.getElementById(link.dataset.dockSection))
+            .filter(Boolean);
+
+        const setActive = (sectionId) => {
+            dockLinks.forEach(link => {
+                const isActive = link.dataset.dockSection === sectionId;
+                if (isActive) {
+                    link.classList.add('bg-[#D4D4D4]', 'text-[#000000]');
+                    link.classList.remove('bg-[#262626]', 'text-[#D4D4D4]', 'hover:bg-[#333333]', 'hover:text-white');
+                    link.setAttribute('aria-current', 'location');
+                } else {
+                    link.classList.remove('bg-[#D4D4D4]', 'text-[#000000]');
+                    link.classList.add('bg-[#262626]', 'text-[#D4D4D4]', 'hover:bg-[#333333]', 'hover:text-white');
+                    link.removeAttribute('aria-current');
+                }
+            });
+        };
+
+        const updateFromScroll = () => {
+            const scrollMid = window.scrollY + window.innerHeight * 0.38;
+            let currentId = sections[0]?.id || 'home';
+
+            for (const sec of sections) {
+                if (sec.offsetTop <= scrollMid) {
+                    currentId = sec.id;
+                }
+            }
+
+            // If scrolled near the bottom of the page, highlight contact
+            if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 120) {
+                if (document.getElementById('contact')) currentId = 'contact';
+            }
+
+            setActive(currentId);
+        };
+
+        let ticking = false;
+        window.addEventListener('scroll', () => {
+            if (!ticking) {
+                window.requestAnimationFrame(() => {
+                    updateFromScroll();
+                    ticking = false;
+                });
+                ticking = true;
+            }
+        }, { passive: true });
+
+        updateFromScroll();
+    }
+
+    // =========================================================================
+    // 9. SUBTLE SCROLL REVEAL FOR SECTIONS
+    // =========================================================================
+    function initScrollReveal() {
+        const targets = document.querySelectorAll('.reveal-section');
+        if (!targets.length) return;
+
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) {
+            targets.forEach(el => el.classList.add('is-visible'));
+            return;
+        }
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('is-visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.08 });
+
+        targets.forEach(el => observer.observe(el));
+    }
+
+    // =========================================================================
+    // 10. EMAIL CTA FEEDBACK TOAST (MAILTO + CLIPBOARD + GMAIL WEB FALLBACK)
+    // =========================================================================
+    function initEmailTriggerToast() {
+        const EMAIL = 'mendozarm2308@gmail.com';
+        const GMAIL_URL = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(EMAIL)}&su=${encodeURIComponent('Project Inquiry — Emmanuel Rodríguez')}`;
+
+        let toastEl = null;
+        let hideTimer = null;
+
+        function showToast() {
+            if (!toastEl) {
+                toastEl = document.createElement('div');
+                toastEl.className = 'fixed bottom-24 left-1/2 -translate-x-1/2 z-[120] bg-[#171717] text-white border border-[#262626] rounded-full px-5 py-3 shadow-2xl flex items-center gap-4 text-xs sm:text-sm font-mono transition-opacity duration-300';
+                toastEl.innerHTML = `
+                    <span class="flex items-center gap-2">
+                        <span class="w-2 h-2 rounded-full bg-[#455CE9]"></span>
+                        <span><strong>${EMAIL}</strong> copied</span>
+                    </span>
+                    <a href="${GMAIL_URL}" target="_blank" rel="noopener noreferrer"
+                       class="px-3.5 py-1 rounded-full bg-[#455CE9] hover:bg-[#364bd4] text-white font-sans font-medium text-xs transition">
+                        Open Gmail ↗
+                    </a>
+                `;
+                document.body.appendChild(toastEl);
+            }
+            toastEl.style.opacity = '1';
+            toastEl.style.pointerEvents = 'auto';
+            clearTimeout(hideTimer);
+            hideTimer = setTimeout(() => {
+                if (toastEl) {
+                    toastEl.style.opacity = '0';
+                    toastEl.style.pointerEvents = 'none';
+                }
+            }, 6500);
+        }
+
+        document.querySelectorAll('.js-email-trigger').forEach(el => {
+            el.addEventListener('click', () => {
+                if (navigator.clipboard && navigator.clipboard.writeText) {
+                    navigator.clipboard.writeText(EMAIL).catch(() => {});
+                }
+                showToast();
+            });
+        });
+    }
 })();
