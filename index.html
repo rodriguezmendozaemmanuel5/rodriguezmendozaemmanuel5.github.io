@@ -683,25 +683,18 @@
 
                 <!-- Card 3.2: Database Management -->
                 <article class="bg-[#1E1E1E] rounded-[32px] p-8 md:p-10 flex flex-col gap-7">
-                    <div class="space-y-4">
-                        <div class="flex items-center justify-center gap-4">
-                            <div class="icon-well w-20 h-20 rounded-full bg-[#141414] border border-white/5 flex items-center justify-center" title="PostgreSQL">
-                                <i class="devicon-postgresql-plain colored text-4xl"></i>
-                            </div>
-                            <div class="icon-well w-20 h-20 rounded-full bg-[#141414] border border-white/5 flex items-center justify-center" title="MySQL">
-                                <i class="devicon-mysql-plain colored text-4xl"></i>
-                            </div>
-                            <div class="icon-well w-20 h-20 rounded-full bg-[#141414] border border-white/5 flex items-center justify-center" title="MongoDB">
-                                <i class="devicon-mongodb-plain colored text-4xl"></i>
-                            </div>
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 place-items-center">
+                        <div class="icon-well w-20 h-20 rounded-full bg-[#141414] border border-white/5 flex items-center justify-center" title="PostgreSQL">
+                            <i class="devicon-postgresql-plain colored text-4xl"></i>
                         </div>
-                        <div class="flex items-center justify-center gap-4">
-                            <div class="icon-well w-20 h-20 rounded-full bg-[#141414] border border-white/5 flex items-center justify-center" title="SQLite / Local DWH">
-                                <i class="devicon-sqlite-plain colored text-4xl"></i>
-                            </div>
-                            <div class="icon-well w-20 h-20 rounded-full bg-[#141414] border border-white/5 flex items-center justify-center" title="Redis / Caching">
-                                <i class="devicon-redis-plain colored text-4xl"></i>
-                            </div>
+                        <div class="icon-well w-20 h-20 rounded-full bg-[#141414] border border-white/5 flex items-center justify-center" title="MySQL">
+                            <i class="devicon-mysql-plain colored text-4xl"></i>
+                        </div>
+                        <div class="icon-well w-20 h-20 rounded-full bg-[#141414] border border-white/5 flex items-center justify-center" title="MongoDB">
+                            <i class="devicon-mongodb-plain colored text-4xl"></i>
+                        </div>
+                        <div class="icon-well w-20 h-20 rounded-full bg-[#141414] border border-white/5 flex items-center justify-center" title="SQLite / Local DWH">
+                            <i class="devicon-sqlite-plain colored text-4xl"></i>
                         </div>
                     </div>
                     <div class="space-y-2.5">
@@ -709,7 +702,7 @@
                             Database Management
                         </h3>
                         <p class="font-display font-light text-[18px] md:text-[20px] text-[#AAAAAA] leading-[1.5]">
-                            Relational &amp; NoSQL querying, complex joins, views, DDL/DML optimization, and caching across PostgreSQL, MySQL, MongoDB, SQLite, and Redis.
+                            Relational &amp; NoSQL querying, complex joins, views, and DDL/DML optimization across PostgreSQL, MySQL, MongoDB, and SQLite.
                         </p>
                     </div>
                 </article>
@@ -752,13 +745,18 @@
 
                 <!-- Card 3.4: Workforce & Financial Modeling -->
                 <article class="bg-[#1E1E1E] rounded-[32px] p-8 md:p-10 flex flex-col gap-7">
-                    <div class="flex flex-wrap items-center gap-4">
-                        <div class="icon-well w-20 h-20 md:w-24 md:h-24 rounded-full bg-[#141414] border border-white/5 flex items-center justify-center shrink-0" title="Workforce Financial Modeling">
-                            <i class="fas fa-scale-balanced text-3xl text-[#455CE9]"></i>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="flex flex-col items-center gap-3">
+                            <div class="icon-well w-20 h-20 md:w-24 md:h-24 rounded-full bg-[#141414] border border-white/5 flex items-center justify-center" title="Bradford Factor — Absenteeism Risk">
+                                <i class="fas fa-user-clock text-3xl text-[#455CE9]"></i>
+                            </div>
+                            <span class="h-[50px] px-5 rounded-full bg-[#141414] text-[#FFFFFF] font-display font-light text-[16px] md:text-[18px] inline-flex items-center justify-center whitespace-nowrap">Bradford Factor</span>
                         </div>
-                        <div class="flex flex-wrap gap-2.5">
-                            <span class="h-[50px] px-6 rounded-full bg-[#141414] text-[#FFFFFF] font-display font-light text-[17px] md:text-[18px] inline-flex items-center">Bradford Factor</span>
-                            <span class="h-[50px] px-6 rounded-full bg-[#141414] text-[#FFFFFF] font-display font-light text-[17px] md:text-[18px] inline-flex items-center">Compa-Ratio</span>
+                        <div class="flex flex-col items-center gap-3">
+                            <div class="icon-well w-20 h-20 md:w-24 md:h-24 rounded-full bg-[#141414] border border-white/5 flex items-center justify-center" title="Compa-Ratio — Compensation Parity">
+                                <i class="fas fa-scale-balanced text-3xl text-[#10B981]"></i>
+                            </div>
+                            <span class="h-[50px] px-5 rounded-full bg-[#141414] text-[#FFFFFF] font-display font-light text-[16px] md:text-[18px] inline-flex items-center justify-center whitespace-nowrap">Compa-Ratio</span>
                         </div>
                     </div>
                     <div class="space-y-2.5">
