@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Emmanuel Rodríguez | People Analytics, SQL, BI &amp; Python Automation</title>
+    <title>Emmanuel Rodríguez | People Analytics, SQL, BI &amp; Software Automation</title>
     <meta name="description"
         content="People & Data Analytics Specialist and Python Automation Developer, dedicated to turning SQL, Power BI, and RPA pipelines into measurable P&L impact.">
     <meta name="author" content="Emmanuel Rodríguez Mendoza">
@@ -12,7 +12,7 @@
     <!-- Open Graph / LinkedIn -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://rodriguezmendozaemmanuel5.github.io/">
-    <meta property="og:title" content="Emmanuel Rodríguez | People Analytics &amp; Python Automation">
+    <meta property="og:title" content="Emmanuel Rodríguez | People Analytics &amp; Software Automation">
     <meta property="og:description"
         content="Bridging quantitative data engineering in SQL & PostgreSQL with executive P&L strategy, Power BI simulators, and Python RPA pipelines.">
     <meta property="og:image" content="assets/dashboard_01_hr_overview.png">
@@ -147,10 +147,24 @@
                 style="background: radial-gradient(circle at 50% 42%, #ACB0B1 0%, #999D9E 52%, #878B8C 100%);">
             <!-- Top Editorial Bar -->
             <div class="relative z-20 w-full max-w-[1680px] mx-auto px-6 md:px-16 pt-9 flex flex-col md:flex-row md:items-start justify-between gap-6 text-[#FFFFFF]">
-                <a href="#home" class="font-sans font-medium text-[20px] tracking-tight hover:opacity-80 transition shrink-0">
-                    © Code by Emmanuel
-                </a>
-                <p class="font-sans font-light text-[17px] md:text-[20px] leading-[1.45] max-w-[600px] md:text-right text-[#FFFFFF]/95">
+                <div class="flex items-center justify-between md:justify-start gap-5 shrink-0">
+                    <a href="#home" class="font-sans font-medium text-[20px] tracking-tight hover:opacity-80 transition shrink-0">
+                        © Code by Emmanuel
+                    </a>
+                    <!-- Language Switcher (Auto-detects ES/EN + Manual Override) -->
+                    <div class="inline-flex items-center rounded-full border border-[#FFFFFF]/35 bg-[#000000]/15 backdrop-blur-sm p-0.5 font-mono text-[11px]"
+                         role="group" aria-label="Language switcher">
+                        <button type="button" data-lang-btn="en"
+                                class="px-2.5 py-1 rounded-full transition cursor-pointer bg-[#FFFFFF] text-[#000000] font-medium">
+                            EN
+                        </button>
+                        <button type="button" data-lang-btn="es"
+                                class="px-2.5 py-1 rounded-full transition cursor-pointer text-[#FFFFFF]/85 hover:text-[#FFFFFF]">
+                            ES
+                        </button>
+                    </div>
+                </div>
+                <p data-i18n="hero.tagline" class="font-sans font-light text-[17px] md:text-[20px] leading-[1.45] max-w-[600px] md:text-right text-[#FFFFFF]/95">
                     People &amp; Data Analytics Specialist and Python Automation Developer, dedicated to turning SQL, Power BI, and RPA pipelines into measurable P&amp;L impact.
                 </p>
             </div>
@@ -168,7 +182,7 @@
             </div>
 
             <!-- Floating Circular Diagonal Arrow (141px, 2px solid #C6C6C6) -->
-            <a href="#intro" aria-label="Scroll to introduction"
+            <a href="#intro" aria-label="Scroll to introduction" data-i18n-aria="hero.scrollAria"
                class="magnetic-btn hidden md:flex absolute right-[10%] lg:right-[15%] top-[36%] z-30 w-[141px] h-[141px] rounded-full border-2 border-[#C6C6C6] items-center justify-center text-[#FFFFFF] hover:bg-white/15 hover:border-white transition group cursor-pointer">
                 <svg class="w-10 h-10 transition-transform duration-300 group-hover:translate-x-1 group-hover:translate-y-1"
                      viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
@@ -180,11 +194,11 @@
             <!-- Oversized Infinite Horizontal Marquee (Lower Third) -->
             <div class="pointer-events-none relative z-20 w-full pb-12 md:pb-16 pt-36 md:pt-48 overflow-hidden select-none">
                 <div class="marquee-track">
-                    <span class="font-sans font-medium text-[#FFFFFF] whitespace-nowrap leading-none tracking-[-0.03em] pr-12"
+                    <span data-i18n="hero.marquee" class="font-sans font-medium text-[#FFFFFF] whitespace-nowrap leading-none tracking-[-0.03em] pr-12"
                           style="font-size: clamp(5rem, 15.6vw, 18.75rem);">
                         People Analytics &amp; Software Developer —
                     </span>
-                    <span class="font-sans font-medium text-[#FFFFFF] whitespace-nowrap leading-none tracking-[-0.03em] pr-12"
+                    <span data-i18n="hero.marquee" class="font-sans font-medium text-[#FFFFFF] whitespace-nowrap leading-none tracking-[-0.03em] pr-12"
                           style="font-size: clamp(5rem, 15.6vw, 18.75rem);" aria-hidden="true">
                         People Analytics &amp; Software Developer —
                     </span>
@@ -197,7 +211,7 @@
             <div class="max-w-[1680px] mx-auto flex flex-col lg:flex-row justify-between items-start gap-12">
                 <!-- Left Primary Statement -->
                 <div class="max-w-[960px]">
-                    <h1 class="font-display font-medium text-[#000000] leading-[1.22] tracking-[-0.02em]"
+                    <h1 data-i18n="intro.headline" class="font-display font-medium text-[#000000] leading-[1.22] tracking-[-0.02em]"
                         style="font-size: clamp(1.75rem, 2.6vw, 2.5rem);">
                         Bridging quantitative data engineering in SQL &amp; PostgreSQL with executive P&amp;L strategy. I build Kimball dimensional models, prescriptive Power BI simulators, and Python RPA pipelines that eliminate operational friction.
                     </h1>
@@ -205,13 +219,13 @@
 
                 <!-- Right Secondary Editorial Copy + Modal Trigger -->
                 <div class="max-w-[480px] lg:text-right flex flex-col lg:items-end">
-                    <p class="font-display font-light text-[20px] md:text-[22px] leading-[1.5] text-[#616161]">
+                    <p data-i18n="intro.subcopy" class="font-display font-light text-[20px] md:text-[22px] leading-[1.5] text-[#616161]">
                         Combining a Master’s in HR Management, a Psychology background, and Software Development (ADSO) to turn workforce and compliance data into automated systems.
                     </p>
 
                     <button type="button" data-open-about
                             class="mt-8 inline-flex items-center gap-4 group focus:outline-none">
-                        <span class="font-display font-normal text-[24px] md:text-[30px] text-[#000000] group-hover:opacity-75 transition">
+                        <span data-i18n="intro.cta" class="font-display font-normal text-[24px] md:text-[30px] text-[#000000] group-hover:opacity-75 transition">
                             More about me
                         </span>
                         <span class="w-12 h-12 rounded-full border-2 border-[#000000] flex items-center justify-center text-[#000000] group-hover:bg-[#000000] group-hover:text-[#FFFFFF] transition">
@@ -234,26 +248,26 @@
         <div class="max-w-[1680px] mx-auto">
             <!-- Section Header -->
             <div class="flex flex-col lg:flex-row justify-between items-start gap-8 mb-10">
-                <h2 class="font-sans font-medium text-[#000000] leading-[1.02] tracking-[-0.03em]"
+                <h2 data-i18n="projects.title" class="font-sans font-medium text-[#000000] leading-[1.02] tracking-[-0.03em]"
                     style="font-size: clamp(3rem, 6vw, 6.25rem);">
                     Impressive Works
                 </h2>
-                <p class="font-display font-light text-[18px] md:text-[22px] leading-[1.45] uppercase tracking-[0.02em] text-[#000000] max-w-[430px] lg:pt-4">
+                <p data-i18n="projects.subtitle" class="font-display font-light text-[18px] md:text-[22px] leading-[1.45] uppercase tracking-[0.02em] text-[#000000] max-w-[430px] lg:pt-4">
                     HERE’S A SELECTION OF PROJECTS THAT SHOWCASE MY PASSION FOR DATA ENGINEERING, BI, AND AUTOMATION.
                 </p>
             </div>
 
             <!-- Interactive Category Filter Pills -->
             <div class="flex flex-wrap items-center gap-3 mb-14" role="group" aria-label="Filter projects by domain">
-                <button type="button" data-filter-btn="all" aria-pressed="true"
+                <button type="button" data-filter-btn="all" data-i18n="projects.filterAll" aria-pressed="true"
                         class="px-6 py-2.5 rounded-full border border-[#000000] bg-[#000000] text-[#FFFFFF] font-mono text-xs md:text-sm transition cursor-pointer">
                     All (4)
                 </button>
-                <button type="button" data-filter-btn="bi" aria-pressed="false"
+                <button type="button" data-filter-btn="bi" data-i18n="projects.filterBi" aria-pressed="false"
                         class="px-6 py-2.5 rounded-full border border-[#000000] bg-[#FFFFFF] text-[#000000] hover:bg-[#000000] hover:text-[#FFFFFF] font-mono text-xs md:text-sm transition cursor-pointer">
                     People Analytics &amp; BI
                 </button>
-                <button type="button" data-filter-btn="rpa" aria-pressed="false"
+                <button type="button" data-filter-btn="rpa" data-i18n="projects.filterRpa" aria-pressed="false"
                         class="px-6 py-2.5 rounded-full border border-[#000000] bg-[#FFFFFF] text-[#000000] hover:bg-[#000000] hover:text-[#FFFFFF] font-mono text-xs md:text-sm transition cursor-pointer">
                     Python &amp; RPA
                 </button>
@@ -268,7 +282,7 @@
                     <div class="relative aspect-[807/470] w-full rounded-[42px] overflow-hidden bg-[#000000] border border-black/10">
                         <img src="assets/dashboard_01_hr_overview.png" alt="Workforce Dynamic Lens — Power BI Executive Overview"
                              class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]">
-                        <div class="absolute top-5 left-5 px-4 py-1.5 rounded-full bg-black/75 backdrop-blur-sm text-white font-mono text-xs">
+                        <div data-i18n="projects.card1Badge" class="absolute top-5 left-5 px-4 py-1.5 rounded-full bg-black/75 backdrop-blur-sm text-white font-mono text-xs">
                             People Analytics • Power BI &amp; DAX
                         </div>
                     </div>
@@ -295,7 +309,7 @@
                     <div class="relative aspect-[807/470] w-full rounded-[42px] overflow-hidden bg-[#000000] border border-black/10">
                         <img src="assets/superhub_dashboard.png" alt="SuperHUB Enterprise RPA &amp; OCR"
                              class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]">
-                        <div class="absolute top-5 left-5 px-4 py-1.5 rounded-full bg-black/75 backdrop-blur-sm text-white font-mono text-xs">
+                        <div data-i18n="projects.card2Badge" class="absolute top-5 left-5 px-4 py-1.5 rounded-full bg-black/75 backdrop-blur-sm text-white font-mono text-xs">
                             Python RPA • Computer Vision &amp; OCR
                         </div>
                     </div>
@@ -312,7 +326,7 @@
                                 SuperHUB Enterprise RPA &amp; OCR
                             </h3>
                         </div>
-                        <span class="hidden sm:inline font-mono text-xs text-[#7E7E7E] shrink-0">OCR Vault</span>
+                        <span data-i18n="projects.card2Tag" class="hidden sm:inline font-mono text-xs text-[#7E7E7E] shrink-0">OCR Vault</span>
                     </div>
                 </article>
 
@@ -322,7 +336,7 @@
                     <div class="relative aspect-[807/470] w-full rounded-[42px] overflow-hidden bg-[#000000] border border-black/10">
                         <img src="assets/acta_word_dashboard.png" alt="IPS Healthcare Audit Bot — Automated Word Report"
                              class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]">
-                        <div class="absolute top-5 left-5 px-4 py-1.5 rounded-full bg-black/75 backdrop-blur-sm text-white font-mono text-xs">
+                        <div data-i18n="projects.card3Badge" class="absolute top-5 left-5 px-4 py-1.5 rounded-full bg-black/75 backdrop-blur-sm text-white font-mono text-xs">
                             Python Automation • Res. 3100
                         </div>
                     </div>
@@ -335,7 +349,7 @@
                                     <polyline points="7 7 17 7 17 17"></polyline>
                                 </svg>
                             </span>
-                            <h3 class="font-sans font-normal text-[24px] md:text-[40px] text-[#000000] tracking-tight leading-tight">
+                            <h3 data-i18n="projects.card3Title" class="font-sans font-normal text-[24px] md:text-[40px] text-[#000000] tracking-tight leading-tight">
                                 IPS Healthcare Audit Bot (Res. 3100)
                             </h3>
                         </div>
@@ -382,8 +396,8 @@
                         </div>
 
                         <div class="flex items-center justify-between font-mono text-xs text-[#7E7E7E]">
-                            <span>4,500+ Employees • Conformed Views</span>
-                            <span class="text-white/80 group-hover:text-white transition">Inspect Schema →</span>
+                            <span data-i18n="projects.card4Meta">4,500+ Employees • Conformed Views</span>
+                            <span data-i18n="projects.card4Cta" class="text-white/80 group-hover:text-white transition">Inspect Schema →</span>
                         </div>
                     </div>
                     <div class="flex items-center justify-between gap-4 px-2">
@@ -410,7 +424,7 @@
                 <a href="#skills"
                    class="rounded-full border border-[#AEAEAE] px-9 py-3.5 inline-flex items-center gap-3 hover:border-[#000000] hover:bg-[#000000] hover:text-[#FFFFFF] transition group">
                     <span class="w-[10px] h-[10px] rounded-full bg-[#000000] group-hover:bg-[#FFFFFF] transition"></span>
-                    <span class="font-sans font-normal text-[20px]">Explore skills</span>
+                    <span data-i18n="projects.exploreSkills" class="font-sans font-normal text-[20px]">Explore skills</span>
                 </a>
             </div>
         </div>
@@ -422,7 +436,7 @@
     <section id="skills" class="reveal-section bg-[#000000] text-[#FFFFFF] px-6 md:px-16 lg:px-24 py-24 md:py-32">
         <!-- Centered Display Headline -->
         <div class="pb-16 md:pb-24 text-center">
-            <h2 class="font-display font-normal text-[#FFFFFF] max-w-[1100px] mx-auto leading-[1.05] tracking-[-0.03em]"
+            <h2 data-i18n="skills.headline" class="font-display font-normal text-[#FFFFFF] max-w-[1100px] mx-auto leading-[1.05] tracking-[-0.03em]"
                 style="font-size: clamp(3.25rem, 7.5vw, 8.5rem);">
                 Skills that fuel my passion
             </h2>
@@ -471,10 +485,10 @@
                         </div>
                     </div>
                     <div class="space-y-2.5">
-                        <h3 class="font-display font-medium text-[26px] md:text-[28px] text-[#FFFFFF] leading-tight">
+                        <h3 data-i18n="skills.c1_1Title" class="font-display font-medium text-[26px] md:text-[28px] text-[#FFFFFF] leading-tight">
                             Data Analytics &amp; BI
                         </h3>
-                        <p class="font-display font-light text-[18px] md:text-[20px] text-[#AAAAAA] leading-[1.5]">
+                        <p data-i18n="skills.c1_1Desc" class="font-display font-light text-[18px] md:text-[20px] text-[#AAAAAA] leading-[1.5]">
                             Prescriptive Power BI dashboards, advanced DAX modeling, What-If simulations, and Kimball Star Schemas engineered for executive P&amp;L visibility.
                         </p>
                     </div>
@@ -497,10 +511,10 @@
                         </div>
                     </div>
                     <div class="space-y-2.5">
-                        <h3 class="font-display font-medium text-[26px] md:text-[28px] text-[#FFFFFF] leading-tight">
+                        <h3 data-i18n="skills.c1_2Title" class="font-display font-medium text-[26px] md:text-[28px] text-[#FFFFFF] leading-tight">
                             Backend Engineering (Python &amp; Node.js)
                         </h3>
-                        <p class="font-display font-light text-[18px] md:text-[20px] text-[#AAAAAA] leading-[1.5]">
+                        <p data-i18n="skills.c1_2Desc" class="font-display font-light text-[18px] md:text-[20px] text-[#AAAAAA] leading-[1.5]">
                             Modular Python &amp; Node.js backend services, FastAPI endpoints, Pandas ETL transformations, and resilient REST APIs for automated data workflows.
                         </p>
                     </div>
@@ -509,18 +523,18 @@
                 <!-- Card 1.3: Core Data & Engineering Concepts -->
                 <article class="bg-[#1E1E1E] rounded-[32px] p-8 md:p-10 flex flex-col gap-7">
                     <div class="flex flex-wrap gap-3">
-                        <span class="h-[50px] px-6 rounded-full bg-[#141414] text-[#FFFFFF] font-display font-light text-[17px] md:text-[18px] inline-flex items-center">Dimensional Modeling</span>
+                        <span data-i18n="skills.pillDim" class="h-[50px] px-6 rounded-full bg-[#141414] text-[#FFFFFF] font-display font-light text-[17px] md:text-[18px] inline-flex items-center">Dimensional Modeling</span>
                         <span class="h-[50px] px-6 rounded-full bg-[#141414] text-[#FFFFFF] font-display font-light text-[17px] md:text-[18px] inline-flex items-center">SCD Type 2</span>
-                        <span class="h-[50px] px-6 rounded-full bg-[#141414] text-[#FFFFFF] font-display font-light text-[17px] md:text-[18px] inline-flex items-center">ETL Architecture</span>
-                        <span class="h-[50px] px-6 rounded-full bg-[#141414] text-[#FFFFFF] font-display font-light text-[17px] md:text-[18px] inline-flex items-center">OOP</span>
-                        <span class="h-[50px] px-6 rounded-full bg-[#141414] text-[#FFFFFF] font-display font-light text-[17px] md:text-[18px] inline-flex items-center">Data Quality</span>
-                        <span class="h-[50px] px-6 rounded-full bg-[#141414] text-[#FFFFFF] font-display font-light text-[17px] md:text-[18px] inline-flex items-center">System Design</span>
+                        <span data-i18n="skills.pillEtl" class="h-[50px] px-6 rounded-full bg-[#141414] text-[#FFFFFF] font-display font-light text-[17px] md:text-[18px] inline-flex items-center">ETL Architecture</span>
+                        <span data-i18n="skills.pillOop" class="h-[50px] px-6 rounded-full bg-[#141414] text-[#FFFFFF] font-display font-light text-[17px] md:text-[18px] inline-flex items-center">OOP</span>
+                        <span data-i18n="skills.pillQuality" class="h-[50px] px-6 rounded-full bg-[#141414] text-[#FFFFFF] font-display font-light text-[17px] md:text-[18px] inline-flex items-center">Data Quality</span>
+                        <span data-i18n="skills.pillSysDesign" class="h-[50px] px-6 rounded-full bg-[#141414] text-[#FFFFFF] font-display font-light text-[17px] md:text-[18px] inline-flex items-center">System Design</span>
                     </div>
                     <div class="space-y-2.5">
-                        <h3 class="font-display font-medium text-[26px] md:text-[28px] text-[#FFFFFF] leading-tight">
+                        <h3 data-i18n="skills.c1_3Title" class="font-display font-medium text-[26px] md:text-[28px] text-[#FFFFFF] leading-tight">
                             Core Data &amp; Engineering Concepts
                         </h3>
-                        <p class="font-display font-light text-[18px] md:text-[20px] text-[#AAAAAA] leading-[1.5]">
+                        <p data-i18n="skills.c1_3Desc" class="font-display font-light text-[18px] md:text-[20px] text-[#AAAAAA] leading-[1.5]">
                             Strong relational fundamentals ensuring historical auditability, clean schema normalization, and maintainable analytical systems.
                         </p>
                     </div>
@@ -529,16 +543,16 @@
                 <!-- Card 1.4: Leadership & Strategic Domain -->
                 <article class="bg-[#1E1E1E] rounded-[32px] p-8 md:p-10 flex flex-col gap-7">
                     <div class="flex flex-wrap gap-3">
-                        <span class="h-[50px] px-6 rounded-full bg-[#141414] text-[#FFFFFF] font-display font-light text-[17px] md:text-[18px] inline-flex items-center">P&amp;L Financial Impact</span>
+                        <span data-i18n="skills.pillPnl" class="h-[50px] px-6 rounded-full bg-[#141414] text-[#FFFFFF] font-display font-light text-[17px] md:text-[18px] inline-flex items-center">P&amp;L Financial Impact</span>
                         <span class="h-[50px] px-6 rounded-full bg-[#141414] text-[#FFFFFF] font-display font-light text-[17px] md:text-[18px] inline-flex items-center">People Analytics</span>
-                        <span class="h-[50px] px-6 rounded-full bg-[#141414] text-[#FFFFFF] font-display font-light text-[17px] md:text-[18px] inline-flex items-center">Executive Storytelling</span>
-                        <span class="h-[50px] px-6 rounded-full bg-[#141414] text-[#FFFFFF] font-display font-light text-[17px] md:text-[18px] inline-flex items-center">Cross-Functional Leadership</span>
+                        <span data-i18n="skills.pillStory" class="h-[50px] px-6 rounded-full bg-[#141414] text-[#FFFFFF] font-display font-light text-[17px] md:text-[18px] inline-flex items-center">Executive Storytelling</span>
+                        <span data-i18n="skills.pillLead" class="h-[50px] px-6 rounded-full bg-[#141414] text-[#FFFFFF] font-display font-light text-[17px] md:text-[18px] inline-flex items-center">Cross-Functional Leadership</span>
                     </div>
                     <div class="space-y-2.5">
-                        <h3 class="font-display font-medium text-[26px] md:text-[28px] text-[#FFFFFF] leading-tight">
+                        <h3 data-i18n="skills.c1_4Title" class="font-display font-medium text-[26px] md:text-[28px] text-[#FFFFFF] leading-tight">
                             Leadership &amp; Strategic Domain
                         </h3>
-                        <p class="font-display font-light text-[18px] md:text-[20px] text-[#AAAAAA] leading-[1.5]">
+                        <p data-i18n="skills.c1_4Desc" class="font-display font-light text-[18px] md:text-[20px] text-[#AAAAAA] leading-[1.5]">
                             Translating technical outputs into boardroom decisions grounded in HR Management, organizational psychology, and measurable ROI.
                         </p>
                     </div>
@@ -573,10 +587,10 @@
                         </div>
                     </div>
                     <div class="space-y-2.5">
-                        <h3 class="font-display font-medium text-[26px] md:text-[28px] text-[#FFFFFF] leading-tight">
+                        <h3 data-i18n="skills.c2_1Title" class="font-display font-medium text-[26px] md:text-[28px] text-[#FFFFFF] leading-tight">
                             RPA &amp; Document Automation
                         </h3>
-                        <p class="font-display font-light text-[18px] md:text-[20px] text-[#AAAAAA] leading-[1.5]">
+                        <p data-i18n="skills.c2_1Desc" class="font-display font-light text-[18px] md:text-[20px] text-[#AAAAAA] leading-[1.5]">
                             Unattended web/desktop bots, programmatic Word (.docx) audit minutes, spreadsheet validation, and automated SMTP executive alerts.
                         </p>
                     </div>
@@ -596,10 +610,10 @@
                         </div>
                     </div>
                     <div class="space-y-2.5">
-                        <h3 class="font-display font-medium text-[26px] md:text-[28px] text-[#FFFFFF] leading-tight">
+                        <h3 data-i18n="skills.c2_2Title" class="font-display font-medium text-[26px] md:text-[28px] text-[#FFFFFF] leading-tight">
                             Computer Vision &amp; OCR
                         </h3>
-                        <p class="font-display font-light text-[18px] md:text-[20px] text-[#AAAAAA] leading-[1.5]">
+                        <p data-i18n="skills.c2_2Desc" class="font-display font-light text-[18px] md:text-[20px] text-[#AAAAAA] leading-[1.5]">
                             Image preprocessing with OpenCV, high-accuracy text extraction via Tesseract OCR, and PDF parsing pipelines with PyMuPDF.
                         </p>
                     </div>
@@ -619,10 +633,10 @@
                         </div>
                     </div>
                     <div class="space-y-2.5">
-                        <h3 class="font-display font-medium text-[26px] md:text-[28px] text-[#FFFFFF] leading-tight">
+                        <h3 data-i18n="skills.c2_3Title" class="font-display font-medium text-[26px] md:text-[28px] text-[#FFFFFF] leading-tight">
                             Cloud, Containers &amp; Deployment
                         </h3>
-                        <p class="font-display font-light text-[18px] md:text-[20px] text-[#AAAAAA] leading-[1.5]">
+                        <p data-i18n="skills.c2_3Desc" class="font-display font-light text-[18px] md:text-[20px] text-[#AAAAAA] leading-[1.5]">
                             Containerized environments with Docker, automated GitHub Pages &amp; Actions delivery, and PostgreSQL server deployments.
                         </p>
                     </div>
@@ -642,10 +656,10 @@
                         </div>
                     </div>
                     <div class="space-y-2.5">
-                        <h3 class="font-display font-medium text-[26px] md:text-[28px] text-[#FFFFFF] leading-tight">
+                        <h3 data-i18n="skills.c2_4Title" class="font-display font-medium text-[26px] md:text-[28px] text-[#FFFFFF] leading-tight">
                             Testing, Security &amp; Auditing
                         </h3>
-                        <p class="font-display font-light text-[18px] md:text-[20px] text-[#AAAAAA] leading-[1.5]">
+                        <p data-i18n="skills.c2_4Desc" class="font-display font-light text-[18px] md:text-[20px] text-[#AAAAAA] leading-[1.5]">
                             Automated test suites with Pytest, JWT/Bcrypt access controls, and deterministic rule engines for healthcare Resolution 3100 audits.
                         </p>
                     </div>
@@ -673,10 +687,10 @@
                         </div>
                     </div>
                     <div class="space-y-2.5">
-                        <h3 class="font-display font-medium text-[26px] md:text-[28px] text-[#FFFFFF] leading-tight">
+                        <h3 data-i18n="skills.c3_1Title" class="font-display font-medium text-[26px] md:text-[28px] text-[#FFFFFF] leading-tight">
                             Programming &amp; Query Languages
                         </h3>
-                        <p class="font-display font-light text-[18px] md:text-[20px] text-[#AAAAAA] leading-[1.5]">
+                        <p data-i18n="skills.c3_1Desc" class="font-display font-light text-[18px] md:text-[20px] text-[#AAAAAA] leading-[1.5]">
                             Fluent in Python for automation, advanced SQL for relational analytics, and clean JavaScript/HTML5/CSS3 for interactive web interfaces.
                         </p>
                     </div>
@@ -699,10 +713,10 @@
                         </div>
                     </div>
                     <div class="space-y-2.5">
-                        <h3 class="font-display font-medium text-[26px] md:text-[28px] text-[#FFFFFF] leading-tight">
+                        <h3 data-i18n="skills.c3_2Title" class="font-display font-medium text-[26px] md:text-[28px] text-[#FFFFFF] leading-tight">
                             Database Management
                         </h3>
-                        <p class="font-display font-light text-[18px] md:text-[20px] text-[#AAAAAA] leading-[1.5]">
+                        <p data-i18n="skills.c3_2Desc" class="font-display font-light text-[18px] md:text-[20px] text-[#AAAAAA] leading-[1.5]">
                             Relational &amp; NoSQL querying, complex joins, views, and DDL/DML optimization across PostgreSQL, MySQL, MongoDB, and SQLite.
                         </p>
                     </div>
@@ -715,10 +729,10 @@
                             <i class="devicon-tailwindcss-original colored text-4xl"></i>
                         </div>
                         <div class="space-y-1.5">
-                            <h3 class="font-display font-medium text-[22px] md:text-[24px] text-[#FFFFFF] leading-tight">
+                            <h3 data-i18n="skills.c3_3aTitle" class="font-display font-medium text-[22px] md:text-[24px] text-[#FFFFFF] leading-tight">
                                 Frontend &amp; UI
                             </h3>
-                            <p class="font-display font-light text-[16px] text-[#AAAAAA] leading-[1.45]">
+                            <p data-i18n="skills.c3_3aDesc" class="font-display font-light text-[16px] text-[#AAAAAA] leading-[1.45]">
                                 Responsive Tailwind CSS systems &amp; clean dashboards.
                             </p>
                         </div>
@@ -734,10 +748,10 @@
                             </div>
                         </div>
                         <div class="space-y-1.5">
-                            <h3 class="font-display font-medium text-[22px] md:text-[24px] text-[#FFFFFF] leading-tight">
+                            <h3 data-i18n="skills.c3_3bTitle" class="font-display font-medium text-[22px] md:text-[24px] text-[#FFFFFF] leading-tight">
                                 Version Control &amp; Collaboration
                             </h3>
-                            <p class="font-display font-light text-[16px] text-[#AAAAAA] leading-[1.45]">
+                            <p data-i18n="skills.c3_3bDesc" class="font-display font-light text-[16px] text-[#AAAAAA] leading-[1.45]">
                                 Branching workflows, conventional commits, and release tagging.
                             </p>
                         </div>
@@ -761,10 +775,10 @@
                         </div>
                     </div>
                     <div class="space-y-2.5">
-                        <h3 class="font-display font-medium text-[26px] md:text-[28px] text-[#FFFFFF] leading-tight">
+                        <h3 data-i18n="skills.c3_4Title" class="font-display font-medium text-[26px] md:text-[28px] text-[#FFFFFF] leading-tight">
                             Workforce &amp; Financial Modeling
                         </h3>
-                        <p class="font-display font-light text-[18px] md:text-[20px] text-[#AAAAAA] leading-[1.5]">
+                        <p data-i18n="skills.c3_4Desc" class="font-display font-light text-[18px] md:text-[20px] text-[#AAAAAA] leading-[1.5]">
                             Quantifying turnover costs, absenteeism spell risk, compensation parity, and SLA breach exposure directly against corporate P&amp;L.
                         </p>
                     </div>
@@ -780,10 +794,10 @@
     <!-- ========================================================================= -->
     <section id="contact" class="reveal-section bg-[#FFFFFF] px-6 md:px-16 lg:px-32 py-24 relative">
         <div class="max-w-[1680px] mx-auto">
-            <p class="font-mono text-[18px] md:text-[20px] text-[#000000] mb-6">
+            <p data-i18n="contact.eyebrow" class="font-mono text-[18px] md:text-[20px] text-[#000000] mb-6">
                 That's all for now.
             </p>
-            <h2 class="font-sans font-normal text-[#000000] leading-[1.08] tracking-[-0.03em]"
+            <h2 data-i18n-html="contact.headlineHtml" class="font-sans font-normal text-[#000000] leading-[1.08] tracking-[-0.03em]"
                 style="font-size: clamp(2.5rem, 5vw, 4.8rem);">
                 Got a project in mind?<br>Let’s talk
             </h2>
@@ -792,6 +806,7 @@
             <div class="relative border-t border-[#000000] my-24 md:my-28">
                 <div class="absolute z-30 right-4 md:right-20 top-0 -translate-y-1/2">
                     <a href="mailto:mendozarm2308@gmail.com?subject=Project%20Inquiry%20%E2%80%94%20Emmanuel%20Rodr%C3%ADguez"
+                       data-i18n="contact.cta"
                        class="js-email-trigger magnetic-btn w-[180px] h-[180px] md:w-[278px] md:h-[278px] rounded-full bg-[#455CE9] hover:bg-[#364bd4] text-[#FFFFFF] flex items-center justify-center font-display font-medium text-[20px] md:text-[24px] shadow-2xl cursor-pointer">
                         Get in touch
                     </a>
@@ -801,15 +816,15 @@
             <!-- Contact Metadata -->
             <div class="pt-12 md:pt-6 flex flex-col sm:flex-row sm:items-center gap-8 sm:gap-16">
                 <div class="space-y-1">
-                    <div class="font-sans text-[15px] text-[#7E7E7E]">Email:</div>
+                    <div data-i18n="contact.emailLabel" class="font-sans text-[15px] text-[#7E7E7E]">Email:</div>
                     <a href="mailto:mendozarm2308@gmail.com?subject=Project%20Inquiry%20%E2%80%94%20Emmanuel%20Rodr%C3%ADguez"
                        class="js-email-trigger font-sans text-[18px] md:text-[24px] text-[#000000] hover:text-[#455CE9] transition break-all">
                         mendozarm2308@gmail.com
                     </a>
                 </div>
                 <div class="space-y-1">
-                    <div class="font-sans text-[15px] text-[#7E7E7E]">Location:</div>
-                    <div class="font-sans text-[18px] md:text-[24px] text-[#000000]">
+                    <div data-i18n="contact.locationLabel" class="font-sans text-[15px] text-[#7E7E7E]">Location:</div>
+                    <div data-i18n="contact.locationValue" class="font-sans text-[18px] md:text-[24px] text-[#000000]">
                         Colombia • Remote &amp; Relocation Ready
                     </div>
                 </div>
@@ -824,11 +839,11 @@
         <div class="max-w-[1680px] mx-auto space-y-12">
             <!-- Top Row: Tagline + 142px White Back-to-Top Circle -->
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-8">
-                <p class="font-display font-light text-[#FFFFFF] leading-[1.08] tracking-[-0.02em]"
+                <p data-i18n="footer.tagline" class="font-display font-light text-[#FFFFFF] leading-[1.08] tracking-[-0.02em]"
                    style="font-size: clamp(2rem, 5.2vw, 6.25rem);">
                     data meets automation.
                 </p>
-                <button type="button" aria-label="Back to top"
+                <button type="button" aria-label="Back to top" data-i18n-aria="footer.topAria"
                         class="js-back-to-top magnetic-btn shrink-0 w-[96px] h-[96px] md:w-[142px] md:h-[142px] rounded-full bg-[#FFFFFF] flex items-center justify-center hover:scale-105 transition">
                     <svg class="w-9 h-9 md:w-12 md:h-12" viewBox="0 0 24 24" fill="none" stroke="#1D1D1D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                         <line x1="12" y1="19" x2="12" y2="5"></line>
@@ -853,22 +868,22 @@
     <nav aria-label="Primary dock navigation"
          class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 bg-[#171717]/95 backdrop-blur-md border border-[#262626] rounded-[18px] px-3 sm:px-5 py-2.5 flex items-center gap-2 sm:gap-[11px] shadow-2xl">
         <!-- 1. Home -->
-        <a href="#home" data-dock-section="home" aria-label="Home" title="Home" aria-current="location"
+        <a href="#home" data-dock-section="home" data-i18n-title="dock.home" aria-label="Home" title="Home" aria-current="location"
            class="w-10 h-10 sm:w-[50px] sm:h-[50px] rounded-full bg-[#D4D4D4] text-[#000000] flex items-center justify-center transition">
             <i class="fas fa-home text-sm sm:text-base"></i>
         </a>
         <!-- 2. Projects -->
-        <a href="#projects" data-dock-section="projects" aria-label="Projects" title="Projects"
+        <a href="#projects" data-dock-section="projects" data-i18n-title="dock.projects" aria-label="Projects" title="Projects"
            class="w-10 h-10 sm:w-[50px] sm:h-[50px] rounded-full bg-[#262626] text-[#D4D4D4] hover:bg-[#333333] hover:text-white flex items-center justify-center transition">
             <i class="fas fa-briefcase text-sm sm:text-base"></i>
         </a>
         <!-- 3. Skills -->
-        <a href="#skills" data-dock-section="skills" aria-label="Skills" title="Skills"
+        <a href="#skills" data-dock-section="skills" data-i18n-title="dock.skills" aria-label="Skills" title="Skills"
            class="w-10 h-10 sm:w-[50px] sm:h-[50px] rounded-full bg-[#262626] text-[#D4D4D4] hover:bg-[#333333] hover:text-white flex items-center justify-center transition">
             <i class="fas fa-layer-group text-sm sm:text-base"></i>
         </a>
         <!-- 4. Round B&W Profile Avatar (Opens About & Quantified Impact Modal) -->
-        <button type="button" data-open-about aria-label="About &amp; Quantified Impact" title="About &amp; Quantified Impact"
+        <button type="button" data-open-about data-i18n-title="dock.about" aria-label="About &amp; Quantified Impact" title="About &amp; Quantified Impact"
                 class="w-10 h-10 sm:w-[50px] sm:h-[50px] rounded-full overflow-hidden border border-[#262626] bg-[#262626] hover:border-[#D4D4D4] transition flex items-center justify-center">
             <img src="assets/profile.jpg" alt="Emmanuel"
                  class="w-full h-full object-cover object-top grayscale contrast-110"
@@ -886,7 +901,7 @@
             <i class="fab fa-linkedin-in text-sm sm:text-base"></i>
         </a>
         <!-- 7. Contact -->
-        <a href="#contact" data-dock-section="contact" aria-label="Contact" title="Contact"
+        <a href="#contact" data-dock-section="contact" data-i18n-title="dock.contact" aria-label="Contact" title="Contact"
            class="w-10 h-10 sm:w-[50px] sm:h-[50px] rounded-full bg-[#262626] text-[#D4D4D4] hover:bg-[#333333] hover:text-white flex items-center justify-center transition">
             <i class="fas fa-paper-plane text-sm sm:text-base"></i>
         </a>
